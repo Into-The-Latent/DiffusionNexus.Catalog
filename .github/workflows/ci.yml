@@ -64,6 +64,10 @@ jobs:
             echo "Catalog changed since v${LAST:-0} - preview is v$VERSION"
           fi
           dn-catalog pack . --out ../dist --version "$VERSION" --channel preview --commit "$GITHUB_SHA"
+      - name: Schema gate (the newest installer must read this catalog)
+        shell: pwsh
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: ./.github/scripts/Test-InstallerSchema.ps1 -Manifest ../dist/manifest.json -Channel Preview
       - name: Re-point the preview pre-release
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |

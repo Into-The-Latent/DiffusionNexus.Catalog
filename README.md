@@ -63,6 +63,10 @@ gets all of it, whichever app the workloads are for.
   format `N` never downloads it; it keeps its last readable catalog and says that a newer version of the
   app is needed. **Move Stable to a new format only once both apps read it**, or the slower app stays
   frozen on its last Stable catalog until it updates. Preview can go first.
+  CI enforces this for the installer: a stable tag is refused while the installer's Latest release reads
+  an older format, and the `preview` release is not rebuilt while the newest installer release
+  (pre-releases included) does (`.github/scripts/Test-InstallerSchema.ps1`, read from the installer
+  release's `build-info.json`). Nothing checks the DiffusionNexus app; that one is still on you.
 - **Rollback** of Stable is a new tag carrying the old content; see above.
 
 ## Validate locally

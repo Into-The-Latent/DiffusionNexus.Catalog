@@ -32,6 +32,9 @@ jobs:
         run: |
           VERSION=${GITHUB_REF_NAME#v}
           dn-catalog pack . --out ../dist --version "$VERSION" --channel stable --commit "$GITHUB_SHA"
+      - name: Schema gate (the Stable installer must read this catalog)
+        shell: pwsh
+        run: ./.github/scripts/Test-InstallerSchema.ps1 -Manifest ../dist/manifest.json -Channel Stable
       - name: Create release
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh release create "$GITHUB_REF_NAME" ../dist/catalog.zip ../dist/manifest.json --title "Catalog $GITHUB_REF_NAME" --generate-notes
