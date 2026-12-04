@@ -1,9 +1,9 @@
 {
   "id": "713496d3-6bf4-405f-97c5-1f4d4c22c11a",
   "name": "LTX-2-3-GGUF",
-  "description": "*Legacy \u2014 superseded by the V1.1 Director pack below.*\n\n**LTX-2.3** (Lightricks) \u2014 a 22B text/image-to-video model with synchronized audio generation, GGUF quantized. Includes four workflows by AIKnowledge2Go: Text2Video, Image2Video, Text\u002BAudio2Video, and Image\u002BAudio2Video.",
+  "description": "*Legacy \u2014 superseded by the V1.1 Director pack below.*\n\n**LTX-2.3** (Lightricks) \u2014 a 22B text/image-to-video model with synchronized audio generation, GGUF quantized. Includes four workflows by Into The Latent: Text2Video, Image2Video, Text\u002BAudio2Video, and Image\u002BAudio2Video.",
   "version": 1,
-  "subVersion": 7,
+  "subVersion": 8,
   "isReleaseConfig": true,
   "isLegacy": true,
   "workloadTarget": "Installer",

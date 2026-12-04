@@ -1,9 +1,9 @@
 {
   "id": "be99376d-c213-4375-94d0-2a9a4a4dc92c",
   "name": "LTX2 - GGUF - Legacy",
-  "description": "**LTX-2** (Lightricks, 19B) \u2014 the predecessor to LTX-2.3, GGUF quantized. Superseded by the LTX-2.3 packs above, kept here for compatibility with existing workflows.\n\nIncludes camera-control and IC-LoRA detailer LoRAs, plus four workflows by AIKnowledge2Go: Text2Video, Image2Video, Text\u002BAudio2Video, and Image\u002BAudio2Video.",
+  "description": "**LTX-2** (Lightricks, 19B) \u2014 the predecessor to LTX-2.3, GGUF quantized. Superseded by the LTX-2.3 packs above, kept here for compatibility with existing workflows.\n\nIncludes camera-control and IC-LoRA detailer LoRAs, plus four workflows by Into The Latent: Text2Video, Image2Video, Text\u002BAudio2Video, and Image\u002BAudio2Video.",
   "version": 2,
-  "subVersion": 0,
+  "subVersion": 1,
   "isReleaseConfig": true,
   "isLegacy": true,
   "workloadTarget": "Installer",

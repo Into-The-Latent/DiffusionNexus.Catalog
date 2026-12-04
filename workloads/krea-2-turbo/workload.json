@@ -3,7 +3,7 @@
   "name": "Krea-2-Turbo",
   "description": "**Krea 2 Turbo** \u2014 Krea AI\u0027s fast image generation and editing model, GGUF quantized with a dedicated Krea2Edit ComfyUI node.\n\n- Turbo-distilled for quick text-to-image and image-editing turnaround\n- \u0022Identity Edit\u0022 LoRA included for consistent-subject edits\n- Non-commercial license\n\nIncludes four workflows by **IntoTheLatent**: Text2Image\u002BUpscale, Upscale-only, Batch Text2Image\u002BUpscale, and Image-Edit.",
   "version": 2,
-  "subVersion": 1,
+  "subVersion": 2,
   "isReleaseConfig": true,
   "isLegacy": false,
   "workloadTarget": "Installer",
@@ -54,6 +54,7 @@
   "selectedLamaCppWheelId": null,
   "gitRepositories": [
     "4ce7b7f6-9374-4aab-a00e-fec2448c28df",
+    "da9fb948-c137-458e-8aac-96f7fe18e200",
     "2043617d-7613-4138-a1d1-8f0d5814a439",
     "40ee7409-7c27-48fc-8192-a9ef5e9d9fbb",
     "b3e6754c-a5cc-42a9-8943-cd5fe7581b2f",

@@ -27,7 +27,7 @@
     "id": "3c83a410-eff3-471b-ba02-2704fa0825f3",
     "url": "https://github.com/alt-key-project/comfyui-dream-video-batches",
     "name": "comfyui-dream-video-batches",
-    "priority": 12,
+    "priority": 8,
     "installRequirements": true,
     "additionalPipPackages": null
   },

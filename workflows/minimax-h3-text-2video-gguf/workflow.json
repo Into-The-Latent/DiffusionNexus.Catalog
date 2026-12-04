@@ -1,8 +1,8 @@
 {
   "id": "8b2109f7-b06b-42e3-9b00-a6c6d03c002d",
   "revision": 0,
-  "last_node_id": 268,
-  "last_link_id": 746,
+  "last_node_id": 270,
+  "last_link_id": 860,
   "nodes": [
     {
       "id": 224,
@@ -92,7 +92,13 @@
           "name": "CLIP",
           "type": "CLIP",
           "links": [
-            603
+            603,
+            773,
+            774,
+            845,
+            846,
+            851,
+            852
           ]
         }
       ],
@@ -159,7 +165,13 @@
           "type": "VAE",
           "links": [
             594,
-            604
+            604,
+            775,
+            776,
+            847,
+            848,
+            853,
+            854
           ]
         }
       ],
@@ -232,12 +244,12 @@
         }
       },
       "widgets_values": [
-        "MiniMax H3\\Tool\\minimax_h3_fl2v_lightx2v_turbo_4step_v0.1_comfy.safetensors",
-        0.75
+        "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+        1
       ],
       "widgets_values_named": {
-        "lora_name": "MiniMax H3\\Tool\\minimax_h3_fl2v_lightx2v_turbo_4step_v0.1_comfy.safetensors",
-        "strength_model": 0.75
+        "lora_name": "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+        "strength_model": 1
       }
     },
     {
@@ -873,10 +885,10 @@
         }
       },
       "widgets_values": [
-        "# Workflow by Into The Latent\nFormerly AIKnowledge2Go\n\n*Content Creator*\n## Contact\n\n- **YouTube:** [Into The Latent](https://www.youtube.com/@IntoTheLatent)\n- **Patreon:** [AIKnowledgeCentral](https://patreon.com/AIKnowledgeCentral)\n- **Book an appointment:** [1hr 1-on-1 Stable Diffusion](https://koalendar.com/e/1hr-1-on-1-stable-diffusion)\n- **Email:** BeyondMatrixDevelopments@gmail.com\n- **Civitai:** [AIknowlege2go](https://civitai.com/user/AIknowlege2go)"
+        "# Workflow by Into The Latent\nFormerly AIKnowledge2Go\n\n*Content Creator*\n## Contact\n\n- **YouTube:** [Into The Latent](https://www.youtube.com/@IntoTheLatent)\n- **Patreon:** [AIKnowledgeCentral](https://patreon.com/AIKnowledgeCentral)\n- **Book an appointment:** [1hr 1-on-1 Stable Diffusion](https://koalendar.com/e/1hr-1-on-1-stable-diffusion)\n- **Email:** BeyondMatrixDevelopments@gmail.com\n- **Civitai:** [Into the Latent](https://civitai.com/user/Into_The_Latent)\n- **Link tree:** [All my Links](https://linktr.ee/intothelatent)\n"
       ],
       "widgets_values_named": {
-        "text": "# Workflow by Into The Latent\nFormerly AIKnowledge2Go\n\n*Content Creator*\n## Contact\n\n- **YouTube:** [Into The Latent](https://www.youtube.com/@IntoTheLatent)\n- **Patreon:** [AIKnowledgeCentral](https://patreon.com/AIKnowledgeCentral)\n- **Book an appointment:** [1hr 1-on-1 Stable Diffusion](https://koalendar.com/e/1hr-1-on-1-stable-diffusion)\n- **Email:** BeyondMatrixDevelopments@gmail.com\n- **Civitai:** [AIknowlege2go](https://civitai.com/user/AIknowlege2go)"
+        "text": "# Workflow by Into The Latent\nFormerly AIKnowledge2Go\n\n*Content Creator*\n## Contact\n\n- **YouTube:** [Into The Latent](https://www.youtube.com/@IntoTheLatent)\n- **Patreon:** [AIKnowledgeCentral](https://patreon.com/AIKnowledgeCentral)\n- **Book an appointment:** [1hr 1-on-1 Stable Diffusion](https://koalendar.com/e/1hr-1-on-1-stable-diffusion)\n- **Email:** BeyondMatrixDevelopments@gmail.com\n- **Civitai:** [Into the Latent](https://civitai.com/user/Into_The_Latent)\n- **Link tree:** [All my Links](https://linktr.ee/intothelatent)\n"
       },
       "color": "#432",
       "bgcolor": "#653"
@@ -1064,73 +1076,6 @@
       }
     },
     {
-      "id": 255,
-      "type": "SamplerCustomAdvanced",
-      "pos": [
-        -212.1479345681558,
-        3619.9897127499075
-      ],
-      "size": [
-        255.5823539209432,
-        434.1990739305784
-      ],
-      "flags": {},
-      "order": 25,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "noise",
-          "type": "NOISE",
-          "link": 618
-        },
-        {
-          "name": "guider",
-          "type": "GUIDER",
-          "link": 619
-        },
-        {
-          "name": "sampler",
-          "type": "SAMPLER",
-          "link": 620
-        },
-        {
-          "name": "sigmas",
-          "type": "SIGMAS",
-          "link": 621
-        },
-        {
-          "name": "latent_image",
-          "type": "LATENT",
-          "link": 641
-        }
-      ],
-      "outputs": [
-        {
-          "name": "output",
-          "type": "LATENT",
-          "links": [
-            617,
-            622
-          ]
-        },
-        {
-          "name": "denoised_output",
-          "type": "LATENT",
-          "links": []
-        }
-      ],
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.30.0",
-        "Node name for S&R": "SamplerCustomAdvanced",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.8",
-          "input_ue_unconnectable": {}
-        }
-      }
-    },
-    {
       "id": 264,
       "type": "MiniMaxH3ImageToVideo",
       "pos": [
@@ -1227,15 +1172,15 @@
         }
       },
       "widgets_values": [
-        "Cinematic photorealistic style, moody upscale KTV lounge aesthetic, soft neon spill mixed with warm booth lamps, detailed skin sheen against glossy leather and whiskey glass reflections. Emphasize older East Asian men with young adult East Asian women. Use <Picture 1> as the primary reference frame.\n\nCUT 1: medium shot across the tufted beige sofa as the two nude young East Asian women sit pressed together, breasts touching, one lazily rolling a silver karaoke mic along her collarbone and down between her cleavage. The two older East Asian men in open dress shirts lean in from both sides, hands sliding up their thighs and over their hips. The women exchange a slow, teasing look, then turn toward the lens with half-lidded eyes and parted lips; one arches as a man’s fingers dip between her legs, the other guides a rough hand onto her breast and squeezes. The camera slowly pushes in from the whiskey glasses on the glass table toward their faces and glistening torsos. Low bass from the private room under soft wet fingers, breathy female moans, and the men’s deeper, hungry exhales.\n\nTRANSITION: a smooth lateral slide past the mic and neon-blurred wall into soft motion streaks —\n\nCUT 2: intimate side three-quarter angle as the left woman straddles the older man’s lap, grinding her wet sex against his open trousers while he grips her waist and thrusts up into her. Beside them, the second woman kneels into the other man’s lap, taking him into her mouth with slow, messy strokes, hair falling over her cheek, eyes glancing up through her lashes. Their breasts sway and press together whenever they lean close; the mic slips forgotten onto the cushion. The camera arcs gently around the sofa, catching both couplings in one continuous move — from her bouncing hips to the other woman’s glistening lips — then tilts up to their flushed, pleasure-drunk expressions. Wet skin sounds sharpen; her moans break into short gasps while he groans low against her neck; the other woman’s muffled sounds mix with his strained breath.",
-        992,
-        992,
+        "",
+        1344,
+        768,
         73
       ],
       "widgets_values_named": {
-        "prompt": "Cinematic photorealistic style, moody upscale KTV lounge aesthetic, soft neon spill mixed with warm booth lamps, detailed skin sheen against glossy leather and whiskey glass reflections. Emphasize older East Asian men with young adult East Asian women. Use <Picture 1> as the primary reference frame.\n\nCUT 1: medium shot across the tufted beige sofa as the two nude young East Asian women sit pressed together, breasts touching, one lazily rolling a silver karaoke mic along her collarbone and down between her cleavage. The two older East Asian men in open dress shirts lean in from both sides, hands sliding up their thighs and over their hips. The women exchange a slow, teasing look, then turn toward the lens with half-lidded eyes and parted lips; one arches as a man’s fingers dip between her legs, the other guides a rough hand onto her breast and squeezes. The camera slowly pushes in from the whiskey glasses on the glass table toward their faces and glistening torsos. Low bass from the private room under soft wet fingers, breathy female moans, and the men’s deeper, hungry exhales.\n\nTRANSITION: a smooth lateral slide past the mic and neon-blurred wall into soft motion streaks —\n\nCUT 2: intimate side three-quarter angle as the left woman straddles the older man’s lap, grinding her wet sex against his open trousers while he grips her waist and thrusts up into her. Beside them, the second woman kneels into the other man’s lap, taking him into her mouth with slow, messy strokes, hair falling over her cheek, eyes glancing up through her lashes. Their breasts sway and press together whenever they lean close; the mic slips forgotten onto the cushion. The camera arcs gently around the sofa, catching both couplings in one continuous move — from her bouncing hips to the other woman’s glistening lips — then tilts up to their flushed, pleasure-drunk expressions. Wet skin sounds sharpen; her moans break into short gasps while he groans low against her neck; the other woman’s muffled sounds mix with his strained breath.",
-        "width": 992,
-        "height": 992,
+        "prompt": "",
+        "width": 1344,
+        "height": 768,
         "length": 73
       }
     },
@@ -1396,173 +1341,12 @@
         }
       },
       "widgets_values": [
-        48,
+        64,
         "increment"
       ],
       "widgets_values_named": {
-        "noise_seed": 48,
+        "noise_seed": 64,
         "control_after_generate": "increment"
-      }
-    },
-    {
-      "id": 243,
-      "type": "PrimitiveStringMultiline",
-      "pos": [
-        -1715.456772928652,
-        3689.7793353514826
-      ],
-      "size": [
-        466.3634849170144,
-        426.16856563629153
-      ],
-      "flags": {},
-      "order": 12,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "STRING",
-          "type": "STRING",
-          "links": [
-            636
-          ]
-        }
-      ],
-      "title": "Input Text (Prompt)",
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.30.0",
-        "Node name for S&R": "PrimitiveStringMultiline",
-        "ue_properties": {
-          "widget_ue_connectable": {
-            "value": true
-          },
-          "version": "7.8",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        "Cinematic hyper-stylized cyberpunk commercial aesthetic, rain-slick neon night, volumetric god-rays and holographic particle FX, ultra-sharp fashion-action polish. Use <Picture 1> as the primary reference frame / first frame.\n\nCUT 1: medium-wide tracking shot of the cyber-warrior standing on a flooded neon street, black armored bodysuit gleaming under rain, electric-blue hair whipping as she lifts a blazing cyan energy katana. Soft translucent holographic rings and floating data shards orbit her body like a product UI halo, refracting through the downpour. She steps forward with calm, lethal confidence, blade tip trailing a bright light-ribbon that cuts raindrops into slow-mo sparks. The camera slowly pushes in and orbits a quarter-turn around her, catching lens flares off the katana and wet asphalt reflections. Driving dark-synth bass with crisp percussion and rising neon pads underscores the rain hiss and electric blade hum.\n\nTRANSITION: a hard light-slash wipe along the katana arc that blooms into cyan motion streaks —\n\nCUT 2: dynamic low-angle hero shot looking up as she snaps into a swift dual-arc slash; the energy blade unleashes a shockwave of holographic shards, rain exploding outward in a crystalline burst while neon billboards smear into speed lines behind her. She lands in a grounded combat stance, eyes sharp, breath steady, residual light particles spiraling around the suit’s glowing circuitry like premium tech accents. The camera surges upward in a dramatic crane rise, then locks into a smooth push-in on her silhouette against the storm of light. The score hits a powerful bass drop, then holds a sleek pulsing groove with airy synth stabs as the VFX settle into glowing after-trails and rain. "
-      ],
-      "widgets_values_named": {
-        "value": "Cinematic hyper-stylized cyberpunk commercial aesthetic, rain-slick neon night, volumetric god-rays and holographic particle FX, ultra-sharp fashion-action polish. Use <Picture 1> as the primary reference frame / first frame.\n\nCUT 1: medium-wide tracking shot of the cyber-warrior standing on a flooded neon street, black armored bodysuit gleaming under rain, electric-blue hair whipping as she lifts a blazing cyan energy katana. Soft translucent holographic rings and floating data shards orbit her body like a product UI halo, refracting through the downpour. She steps forward with calm, lethal confidence, blade tip trailing a bright light-ribbon that cuts raindrops into slow-mo sparks. The camera slowly pushes in and orbits a quarter-turn around her, catching lens flares off the katana and wet asphalt reflections. Driving dark-synth bass with crisp percussion and rising neon pads underscores the rain hiss and electric blade hum.\n\nTRANSITION: a hard light-slash wipe along the katana arc that blooms into cyan motion streaks —\n\nCUT 2: dynamic low-angle hero shot looking up as she snaps into a swift dual-arc slash; the energy blade unleashes a shockwave of holographic shards, rain exploding outward in a crystalline burst while neon billboards smear into speed lines behind her. She lands in a grounded combat stance, eyes sharp, breath steady, residual light particles spiraling around the suit’s glowing circuitry like premium tech accents. The camera surges upward in a dramatic crane rise, then locks into a smooth push-in on her silhouette against the storm of light. The score hits a powerful bass drop, then holds a sleek pulsing groove with airy synth stabs as the VFX settle into glowing after-trails and rain. "
-      },
-      "color": "#232",
-      "bgcolor": "#353"
-    },
-    {
-      "id": 238,
-      "type": "PathchSageAttentionKJ",
-      "pos": [
-        -2375.4064682599937,
-        3885.1401477354475
-      ],
-      "size": [
-        295.9293285855001,
-        92.14468892737978
-      ],
-      "flags": {},
-      "order": 26,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "model",
-          "type": "MODEL",
-          "link": 597
-        }
-      ],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            601
-          ]
-        }
-      ],
-      "properties": {
-        "cnr_id": "comfyui-kjnodes",
-        "ver": "1.4.7",
-        "Node name for S&R": "PathchSageAttentionKJ",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.8",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        "auto",
-        false
-      ],
-      "widgets_values_named": {
-        "sage_attention": "auto",
-        "allow_compile": false
-      }
-    },
-    {
-      "id": 265,
-      "type": "ITLResolutionSelector",
-      "pos": [
-        -988.4491109489442,
-        4379.890369096929
-      ],
-      "size": [
-        270,
-        252
-      ],
-      "flags": {},
-      "order": 13,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "width",
-          "type": "INT",
-          "links": [
-            726
-          ]
-        },
-        {
-          "name": "height",
-          "type": "INT",
-          "links": [
-            727
-          ]
-        }
-      ],
-      "properties": {
-        "cnr_id": "comfyui-intothelatent-utils",
-        "ver": "1.6.1",
-        "Node name for S&R": "ITLResolutionSelector",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.8"
-        }
-      },
-      "widgets_values": [
-        "default",
-        "megapixel",
-        "1:1 (Square)",
-        1,
-        992,
-        992,
-        32,
-        "landscape",
-        null,
-        ""
-      ],
-      "widgets_values_named": {
-        "profile": "default",
-        "resolution_mode": "megapixel",
-        "aspect_ratio": "1:1 (Square)",
-        "megapixels": 1,
-        "width": 992,
-        "height": 992,
-        "snap_multiple": 32,
-        "orientation": "landscape",
-        "⟷ Orientation: Landscape": null,
-        "output_resolution": ""
       }
     },
     {
@@ -1577,7 +1361,7 @@
         59.27611944608998
       ],
       "flags": {},
-      "order": 14,
+      "order": 12,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -1607,38 +1391,6 @@
       }
     },
     {
-      "id": 268,
-      "type": "Note",
-      "pos": [
-        -2787.4989476520614,
-        3577.043370535076
-      ],
-      "size": [
-        381.173049715208,
-        88
-      ],
-      "flags": {},
-      "order": 15,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [],
-      "properties": {
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.8",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        "Make sure to select the model that says fl2va not the ref2va"
-      ],
-      "widgets_values_named": {
-        "text": "Make sure to select the model that says fl2va not the ref2va"
-      },
-      "color": "#432",
-      "bgcolor": "#653"
-    },
-    {
       "id": 261,
       "type": "VHS_VideoCombine",
       "pos": [
@@ -1647,7 +1399,7 @@
       ],
       "size": [
         337.50585804966454,
-        665.5058580496645
+        529.4319188855226
       ],
       "flags": {},
       "order": 30,
@@ -1717,13 +1469,13 @@
           "hidden": false,
           "paused": false,
           "params": {
-            "filename": "Minimax-H3_00019-audio.mp4",
-            "subfolder": "",
+            "filename": "T2V-Minimax-H3_00006-audio.mp4",
+            "subfolder": "2026-08-30",
             "type": "output",
             "format": "video/h264-mp4",
             "frame_rate": 24,
-            "workflow": "Minimax-H3_00019.png",
-            "fullpath": "E:\\AI\\comfy_output\\Minimax-H3_00019-audio.mp4"
+            "workflow": "T2V-Minimax-H3_00006.png",
+            "fullpath": "E:\\AI\\comfy_output\\2026-08-30\\T2V-Minimax-H3_00006-audio.mp4"
           }
         }
       },
@@ -1742,15 +1494,282 @@
           "hidden": false,
           "paused": false,
           "params": {
-            "filename": "Minimax-H3_00019-audio.mp4",
-            "subfolder": "",
+            "filename": "T2V-Minimax-H3_00006-audio.mp4",
+            "subfolder": "2026-08-30",
             "type": "output",
             "format": "video/h264-mp4",
             "frame_rate": 24,
-            "workflow": "Minimax-H3_00019.png",
-            "fullpath": "E:\\AI\\comfy_output\\Minimax-H3_00019-audio.mp4"
+            "workflow": "T2V-Minimax-H3_00006.png",
+            "fullpath": "E:\\AI\\comfy_output\\2026-08-30\\T2V-Minimax-H3_00006-audio.mp4"
           }
         }
+      }
+    },
+    {
+      "id": 268,
+      "type": "Note",
+      "pos": [
+        -2787.4989476520614,
+        3577.043370535076
+      ],
+      "size": [
+        381.173049715208,
+        88
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Make sure to select the model that says fl2va not the ref2va"
+      ],
+      "widgets_values_named": {
+        "text": "Make sure to select the model that says fl2va not the ref2va"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 255,
+      "type": "SamplerCustomAdvanced",
+      "pos": [
+        -207.32262631971938,
+        3607.4439113039725
+      ],
+      "size": [
+        255.5823539209432,
+        434.1990739305784
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "noise",
+          "type": "NOISE",
+          "link": 618
+        },
+        {
+          "name": "guider",
+          "type": "GUIDER",
+          "link": 619
+        },
+        {
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 620
+        },
+        {
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 621
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 641
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "LATENT",
+          "links": [
+            617,
+            622
+          ]
+        },
+        {
+          "name": "denoised_output",
+          "type": "LATENT",
+          "links": []
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.30.0",
+        "Node name for S&R": "SamplerCustomAdvanced",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      }
+    },
+    {
+      "id": 238,
+      "type": "PathchSageAttentionKJ",
+      "pos": [
+        -2384.489240135616,
+        3904.9278730460906
+      ],
+      "size": [
+        295.9293285855001,
+        92.14468892737978
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 597
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            601,
+            771,
+            772,
+            843,
+            844,
+            849,
+            850
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "1.4.7",
+        "Node name for S&R": "PathchSageAttentionKJ",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "auto",
+        false
+      ],
+      "widgets_values_named": {
+        "sage_attention": "auto",
+        "allow_compile": false
+      }
+    },
+    {
+      "id": 243,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        -1651.7627040492914,
+        3681.093780504298
+      ],
+      "size": [
+        466.3634849170144,
+        426.16856563629153
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            636
+          ]
+        }
+      ],
+      "title": "Input Text (Prompt)",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.30.0",
+        "Node name for S&R": "PrimitiveStringMultiline",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "value": true
+          },
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "Two mechanics under a car on a lift. The older man with the grey stubble (S1) \nsays, flatly, “That’s not the gearbox.” The younger one (S2) answers from the \nother side of the car, half-laughing, “It’s absolutely the gearbox.” The camera is \na locked-off wide shot. Sound: a compressor cycling, a radio somewhere distant. No \nmusic"
+      ],
+      "widgets_values_named": {
+        "value": "Two mechanics under a car on a lift. The older man with the grey stubble (S1) \nsays, flatly, “That’s not the gearbox.” The younger one (S2) answers from the \nother side of the car, half-laughing, “It’s absolutely the gearbox.” The camera is \na locked-off wide shot. Sound: a compressor cycling, a radio somewhere distant. No \nmusic"
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 265,
+      "type": "ITLResolutionSelector",
+      "pos": [
+        -988.4491109489442,
+        4379.890369096929
+      ],
+      "size": [
+        270,
+        300
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            726
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            727
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "Into-The-Latent/ComfyUI-IntoTheLatent-Utils",
+        "ver": "1.6.1",
+        "Node name for S&R": "ITLResolutionSelector",
+        "cnr_id": "comfyui-intothelatent-utils",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "default",
+        "megapixel",
+        "16:9 (Widescreen)",
+        1,
+        1344,
+        768,
+        32,
+        "landscape",
+        null,
+        ""
+      ],
+      "widgets_values_named": {
+        "profile": "default",
+        "resolution_mode": "megapixel",
+        "aspect_ratio": "16:9 (Widescreen)",
+        "megapixels": 1,
+        "width": 1344,
+        "height": 768,
+        "snap_multiple": 32,
+        "orientation": "landscape",
+        "⟷ Orientation: Landscape": null,
+        "output_resolution": ""
       }
     }
   ],
@@ -2033,10 +2052,10 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.7785148245658979,
+      "scale": 0.7077407496053663,
       "offset": [
-        3338.178812512044,
-        -3347.519486645185
+        3138.853114303107,
+        -3398.2154601736343
       ]
     },
     "frontendVersion": "1.49.6",
@@ -2488,12 +2507,12 @@
       }
     ],
     "links_added_by_ue": [
-      741,
-      742,
-      743,
-      744,
-      745,
-      746
+      855,
+      856,
+      857,
+      858,
+      859,
+      860
     ]
   },
   "version": 0.4

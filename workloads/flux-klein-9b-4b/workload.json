@@ -1,9 +1,9 @@
 {
   "id": "f07ee6e0-742f-47a5-9828-b48d2601ccf3",
   "name": "Flux-Klein 9b \u002B 4b",
-  "description": "**FLUX.2 [klein]** (Black Forest Labs) \u2014 BFL\u0027s fastest image model family, unifying text-to-image generation and multi-reference editing in one compact architecture.\n\n- End-to-end inference in **under a second**, step-distilled to 4 inference steps\n- 9B variant defines the quality/latency frontier; 4B variant trades a little quality for even more speed\n- Non-commercial license; GGUF quantized (via unsloth) for both sizes\n\nIncludes three workflows by AIKnowledge2Go: **Text-to-Image**, **Image-Edit**, and an **Anime-to-Real** conversion flow.",
+  "description": "**FLUX.2 [klein]** (Black Forest Labs) \u2014 BFL\u0027s fastest image model family, unifying text-to-image generation and multi-reference editing in one compact architecture.\n\n- End-to-end inference in **under a second**, step-distilled to 4 inference steps\n- 9B variant defines the quality/latency frontier; 4B variant trades a little quality for even more speed\n- Non-commercial license; GGUF quantized (via unsloth) for both sizes\n\nIncludes three workflows by Into The Latent: **Text-to-Image**, **Image-Edit**, and an **Anime-to-Real** conversion flow.",
   "version": 2,
-  "subVersion": 1,
+  "subVersion": 2,
   "isReleaseConfig": true,
   "isLegacy": false,
   "workloadTarget": "Installer",
@@ -221,6 +221,42 @@
       ],
       "url": "",
       "destination": "models/diffusion_models",
+      "vramProfile": "VRAM_16GB",
+      "enabled": true,
+      "isPlaceholder": false
+    },
+    {
+      "id": "24b4939c-26b4-4991-a111-186811058363",
+      "name": "Anime2Real (Klein 9B)",
+      "downloadLinks": [
+        {
+          "id": "44853eed-a668-4f39-887b-888310efde5d",
+          "url": "https://civitai.com/api/download/models/2674717",
+          "vramProfile": null,
+          "destination": "",
+          "enabled": true
+        }
+      ],
+      "url": "",
+      "destination": "models/loras",
+      "vramProfile": "VRAM_16GB",
+      "enabled": true,
+      "isPlaceholder": false
+    },
+    {
+      "id": "840752e5-4ab3-4663-b4d3-c352258604b3",
+      "name": "Anything to Real Characters (Klein 9B)",
+      "downloadLinks": [
+        {
+          "id": "220eadca-8aff-4825-b496-8f2cc5c2142d",
+          "url": "https://huggingface.co/WarmBloodAban/Flux2_Klein_Anything_to_Real_Characters/resolve/main/Flux2%20Klein%E5%8A%A8%E6%BC%AB%E8%BD%AC%E5%86%99%E5%AE%9E%E7%9C%9F%E4%BA%BA%20AnythingtoRealCharacters.safetensors",
+          "vramProfile": null,
+          "destination": "",
+          "enabled": true
+        }
+      ],
+      "url": "",
+      "destination": "models/loras",
       "vramProfile": "VRAM_16GB",
       "enabled": true,
       "isPlaceholder": false

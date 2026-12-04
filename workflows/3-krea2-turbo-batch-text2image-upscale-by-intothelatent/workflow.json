@@ -1,8 +1,8 @@
 {
   "id": "f4a43a27-c8c2-45ee-9147-383d5d7778f7",
   "revision": 0,
-  "last_node_id": 101,
-  "last_link_id": 109,
+  "last_node_id": 103,
+  "last_link_id": 114,
   "nodes": [
     {
       "id": 38,
@@ -42,6 +42,9 @@
       "widgets_values": [
         "4x-UltraSharp.pth"
       ],
+      "widgets_values_named": {
+        "model_name": "4x-UltraSharp.pth"
+      },
       "color": "#2a363b",
       "bgcolor": "#3f5159",
       "shape": 1
@@ -83,6 +86,9 @@
       "widgets_values": [
         "model"
       ],
+      "widgets_values_named": {
+        "Constant": "model"
+      },
       "color": "#223",
       "bgcolor": "#335"
     },
@@ -123,6 +129,9 @@
       "widgets_values": [
         "vae"
       ],
+      "widgets_values_named": {
+        "Constant": "vae"
+      },
       "color": "#322",
       "bgcolor": "#533"
     },
@@ -163,6 +172,9 @@
       "widgets_values": [
         "PosPrompt"
       ],
+      "widgets_values_named": {
+        "Constant": "PosPrompt"
+      },
       "color": "#332922",
       "bgcolor": "#593930"
     },
@@ -203,6 +215,9 @@
       "widgets_values": [
         "NegPrompt"
       ],
+      "widgets_values_named": {
+        "Constant": "NegPrompt"
+      },
       "color": "#332922",
       "bgcolor": "#593930"
     },
@@ -266,7 +281,25 @@
             "url": "/api/view?filename=rgthree.compare._temp_lmauz_00002_.png&type=temp&subfolder=&rand=0.4227543453388748"
           }
         ]
-      ]
+      ],
+      "widgets_values_named": {
+        "rgthree_comparer": {
+          "images": [
+            {
+              "name": "A",
+              "selected": true,
+              "url": "/api/view?filename=rgthree.compare._temp_lmauz_00001_.png&type=temp&subfolder=&rand=0.3245562137034511",
+              "img": {}
+            },
+            {
+              "name": "B",
+              "selected": true,
+              "url": "/api/view?filename=rgthree.compare._temp_lmauz_00002_.png&type=temp&subfolder=&rand=0.4227543453388748",
+              "img": {}
+            }
+          ]
+        }
+      }
     },
     {
       "id": 57,
@@ -304,7 +337,10 @@
       },
       "widgets_values": [
         "qwen_image_vae.safetensors"
-      ]
+      ],
+      "widgets_values_named": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
     },
     {
       "id": 53,
@@ -348,6 +384,9 @@
       "widgets_values": [
         "clip"
       ],
+      "widgets_values_named": {
+        "Constant": "clip"
+      },
       "color": "#432",
       "bgcolor": "#653"
     },
@@ -393,6 +432,9 @@
       "widgets_values": [
         "model"
       ],
+      "widgets_values_named": {
+        "Constant": "model"
+      },
       "color": "#223",
       "bgcolor": "#335"
     },
@@ -438,6 +480,9 @@
       "widgets_values": [
         "vae"
       ],
+      "widgets_values_named": {
+        "Constant": "vae"
+      },
       "color": "#322",
       "bgcolor": "#533"
     },
@@ -514,7 +559,7 @@
       },
       "widgets_values": [
         2,
-        498605193067086,
+        690486575170183,
         "randomize",
         9,
         1,
@@ -534,7 +579,30 @@
         true,
         false,
         1
-      ]
+      ],
+      "widgets_values_named": {
+        "upscale_by": 2,
+        "seed": 690486575170183,
+        "control_after_generate": "randomize",
+        "steps": 9,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 0.15,
+        "mode_type": "Linear",
+        "tile_width": 1024,
+        "tile_height": 1024,
+        "mask_blur": 8,
+        "tile_padding": 32,
+        "seam_fix_mode": "None",
+        "seam_fix_denoise": 1,
+        "seam_fix_width": 64,
+        "seam_fix_mask_blur": 8,
+        "seam_fix_padding": 16,
+        "force_uniform_tiles": true,
+        "tiled_decode": false,
+        "batch_size": 1
+      }
     },
     {
       "id": 42,
@@ -576,7 +644,10 @@
       },
       "widgets_values": [
         "%date:yyyy-MM-dd%/KT-Upscale"
-      ]
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "%date:yyyy-MM-dd%/KT-Upscale"
+      }
     },
     {
       "id": 22,
@@ -616,6 +687,9 @@
       "widgets_values": [
         "clip"
       ],
+      "widgets_values_named": {
+        "Constant": "clip"
+      },
       "color": "#432",
       "bgcolor": "#653"
     },
@@ -682,7 +756,7 @@
           "widget": {
             "name": "text"
           },
-          "link": 91
+          "link": 111
         }
       ],
       "outputs": [
@@ -709,6 +783,9 @@
       "widgets_values": [
         ""
       ],
+      "widgets_values_named": {
+        "text": ""
+      },
       "color": "#232",
       "bgcolor": "#353"
     },
@@ -750,117 +827,12 @@
         "qwen3vl_4b_fp8_scaled.safetensors",
         "krea2",
         "default"
-      ]
-    },
-    {
-      "id": 93,
-      "type": "Power Lora Loader (rgthree)",
-      "pos": [
-        -3320.5142138611127,
-        -1780.6077493285418
       ],
-      "size": [
-        340.519921875,
-        118
-      ],
-      "flags": {},
-      "order": 17,
-      "mode": 0,
-      "inputs": [
-        {
-          "dir": 3,
-          "name": "model",
-          "type": "MODEL",
-          "link": 107
-        },
-        {
-          "dir": 3,
-          "name": "clip",
-          "type": "CLIP",
-          "link": 96
-        }
-      ],
-      "outputs": [
-        {
-          "dir": 4,
-          "name": "MODEL",
-          "shape": 3,
-          "type": "MODEL",
-          "links": [
-            97
-          ]
-        },
-        {
-          "dir": 4,
-          "name": "CLIP",
-          "shape": 3,
-          "type": "CLIP",
-          "links": [
-            98
-          ]
-        }
-      ],
-      "properties": {
-        "cnr_id": "rgthree-comfy",
-        "ver": "1.0.2606200020",
-        "Show Strengths": "Single Strength",
-        "Match": "",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.8"
-        }
-      },
-      "widgets_values": [
-        {},
-        {
-          "type": "PowerLoraLoaderHeaderWidget"
-        },
-        {},
-        ""
-      ]
-    },
-    {
-      "id": 21,
-      "type": "SaveImage",
-      "pos": [
-        -671.4899868395163,
-        -1736.7661790085958
-      ],
-      "size": [
-        392.04588719522644,
-        313.90384891793565
-      ],
-      "flags": {},
-      "order": 28,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "images",
-          "type": "IMAGE",
-          "link": 20
-        }
-      ],
-      "outputs": [
-        {
-          "name": "images",
-          "type": "IMAGE",
-          "links": null
-        }
-      ],
-      "properties": {
-        "cnr_id": "comfy-core",
-        "ver": "0.3.75",
-        "Node name for S&R": "SaveImage",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "version": "7.5.1",
-          "input_ue_unconnectable": {}
-        }
-      },
-      "widgets_values": [
-        "%date:yyyy-MM-dd%/Krea-Turbo_16-9"
-      ]
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+        "type": "krea2",
+        "device": "default"
+      }
     },
     {
       "id": 98,
@@ -888,8 +860,11 @@
         }
       },
       "widgets_values": [
-        "# Workflow by Into The Latent\nFormerly AIKnowledge2Go\n\n*Content Creator*\n## Contact\n\n- **YouTube:** [Into The Latent](https://www.youtube.com/@IntoTheLatent)\n- **Patreon:** [AIKnowledgeCentral](https://patreon.com/AIKnowledgeCentral)\n- **Book an appointment:** [1hr 1-on-1 Stable Diffusion](https://koalendar.com/e/1hr-1-on-1-stable-diffusion)\n- **Email:** BeyondMatrixDevelopments@gmail.com\n- **Civitai:** [AIknowlege2go](https://civitai.com/user/AIknowlege2go)"
+        "# Workflow by Into The Latent\nFormerly AIKnowledge2Go\n\n*Content Creator*\n## Contact\n\n- **YouTube:** [Into The Latent](https://www.youtube.com/@IntoTheLatent)\n- **Patreon:** [AIKnowledgeCentral](https://patreon.com/AIKnowledgeCentral)\n- **Book an appointment:** [1hr 1-on-1 Stable Diffusion](https://koalendar.com/e/1hr-1-on-1-stable-diffusion)\n- **Email:** BeyondMatrixDevelopments@gmail.com\n- **Civitai:** [Into the Latent](https://civitai.com/user/Into_The_Latent)\n- **Link tree:** [All my Links](https://linktr.ee/intothelatent)\n"
       ],
+      "widgets_values_named": {
+        "text": "# Workflow by Into The Latent\nFormerly AIKnowledge2Go\n\n*Content Creator*\n## Contact\n\n- **YouTube:** [Into The Latent](https://www.youtube.com/@IntoTheLatent)\n- **Patreon:** [AIKnowledgeCentral](https://patreon.com/AIKnowledgeCentral)\n- **Book an appointment:** [1hr 1-on-1 Stable Diffusion](https://koalendar.com/e/1hr-1-on-1-stable-diffusion)\n- **Email:** BeyondMatrixDevelopments@gmail.com\n- **Civitai:** [Into the Latent](https://civitai.com/user/Into_The_Latent)\n- **Link tree:** [All my Links](https://linktr.ee/intothelatent)\n"
+      },
       "color": "#432",
       "bgcolor": "#653"
     },
@@ -932,44 +907,6 @@
       "bgcolor": "#fff0"
     },
     {
-      "id": 97,
-      "type": "LoaderGGUF",
-      "pos": [
-        -3672.994367588958,
-        -1782.4722205355138
-      ],
-      "size": [
-        270,
-        58
-      ],
-      "flags": {},
-      "order": 11,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "MODEL",
-          "type": "MODEL",
-          "links": [
-            107
-          ]
-        }
-      ],
-      "properties": {
-        "cnr_id": "gguf",
-        "ver": "2.9.4",
-        "Node name for S&R": "LoaderGGUF",
-        "ue_properties": {
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "version": "7.8"
-        }
-      },
-      "widgets_values": [
-        "krea2_turbo-Q3_K_S.gguf"
-      ]
-    },
-    {
       "id": 36,
       "type": "EmptySD3LatentImage",
       "pos": [
@@ -990,7 +927,7 @@
           "widget": {
             "name": "width"
           },
-          "link": 108
+          "link": 113
         },
         {
           "name": "height",
@@ -998,7 +935,7 @@
           "widget": {
             "name": "height"
           },
-          "link": 109
+          "link": 114
         }
       ],
       "outputs": [
@@ -1022,10 +959,15 @@
         }
       },
       "widgets_values": [
-        1008,
-        1008,
+        864,
+        1152,
         1
-      ]
+      ],
+      "widgets_values_named": {
+        "width": 864,
+        "height": 1152,
+        "batch_size": 1
+      }
     },
     {
       "id": 25,
@@ -1039,7 +981,7 @@
         58.692625521017135
       ],
       "flags": {},
-      "order": 12,
+      "order": 11,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -1064,6 +1006,9 @@
       "widgets_values": [
         "model"
       ],
+      "widgets_values_named": {
+        "Constant": "model"
+      },
       "color": "#223",
       "bgcolor": "#335"
     },
@@ -1114,8 +1059,7 @@
           "version": "7.5.1",
           "input_ue_unconnectable": {}
         }
-      },
-      "widgets_values": []
+      }
     },
     {
       "id": 16,
@@ -1129,7 +1073,7 @@
         60
       ],
       "flags": {},
-      "order": 13,
+      "order": 12,
       "mode": 0,
       "inputs": [],
       "outputs": [
@@ -1154,57 +1098,11 @@
       "widgets_values": [
         "vae"
       ],
+      "widgets_values_named": {
+        "Constant": "vae"
+      },
       "color": "#322",
       "bgcolor": "#533"
-    },
-    {
-      "id": 100,
-      "type": "AI2GoResolutionSelector",
-      "pos": [
-        -1557.8194483512202,
-        -1362.6661210504928
-      ],
-      "size": [
-        272.4322265625,
-        252
-      ],
-      "flags": {},
-      "order": 14,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "width",
-          "type": "INT",
-          "links": [
-            108
-          ]
-        },
-        {
-          "name": "height",
-          "type": "INT",
-          "links": [
-            109
-          ]
-        }
-      ],
-      "properties": {
-        "aux_id": "Little-God1983/ComfyUI-AI2Go-Utils",
-        "ver": "23769a02fa29adf9f96fe7738436cb1102d5501e",
-        "Node name for S&R": "AI2GoResolutionSelector"
-      },
-      "widgets_values": [
-        "default",
-        "megapixel",
-        "1:1 (Square)",
-        1,
-        1000,
-        1000,
-        8,
-        "landscape",
-        null,
-        ""
-      ]
     },
     {
       "id": 35,
@@ -1232,7 +1130,7 @@
           "widget": {
             "name": "text"
           },
-          "link": 90
+          "link": 112
         }
       ],
       "outputs": [
@@ -1259,6 +1157,9 @@
       "widgets_values": [
         ""
       ],
+      "widgets_values_named": {
+        "text": ""
+      },
       "color": "#322",
       "bgcolor": "#533"
     },
@@ -1319,14 +1220,23 @@
         }
       },
       "widgets_values": [
-        901781186121225,
+        228833242412867,
         "randomize",
         8,
         1,
         "euler",
         "simple",
         1
-      ]
+      ],
+      "widgets_values_named": {
+        "seed": 228833242412867,
+        "control_after_generate": "randomize",
+        "steps": 8,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1
+      }
     },
     {
       "id": 45,
@@ -1372,6 +1282,9 @@
       "widgets_values": [
         "PosPrompt"
       ],
+      "widgets_values_named": {
+        "Constant": "PosPrompt"
+      },
       "color": "#332922",
       "bgcolor": "#593930"
     },
@@ -1419,8 +1332,163 @@
       "widgets_values": [
         "NegPrompt"
       ],
+      "widgets_values_named": {
+        "Constant": "NegPrompt"
+      },
       "color": "#332922",
       "bgcolor": "#593930"
+    },
+    {
+      "id": 97,
+      "type": "LoaderGGUF",
+      "pos": [
+        -3672.994367588958,
+        -1782.4722205355138
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            107
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "gguf",
+        "ver": "2.9.4",
+        "Node name for S&R": "LoaderGGUF",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "krea2_turbo-Q3_K_S.gguf"
+      ],
+      "widgets_values_named": {
+        "gguf_name": "krea2_turbo-Q3_K_S.gguf"
+      }
+    },
+    {
+      "id": 103,
+      "type": "ITLResolutionSelector",
+      "pos": [
+        -1532.6167134115456,
+        -1294.6530912268388
+      ],
+      "size": [
+        270,
+        300
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            113
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            114
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-intothelatent-utils",
+        "ver": "136ff90b6e994f6d3a030ad7d390700621abedc1",
+        "Node name for S&R": "ITLResolutionSelector",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "default",
+        "megapixel",
+        "4:3 (Standard)",
+        1,
+        864,
+        1152,
+        8,
+        "portrait",
+        null,
+        ""
+      ],
+      "widgets_values_named": {
+        "profile": "default",
+        "resolution_mode": "megapixel",
+        "aspect_ratio": "4:3 (Standard)",
+        "megapixels": 1,
+        "width": 864,
+        "height": 1152,
+        "snap_multiple": 8,
+        "orientation": "portrait",
+        "⟷ Orientation: Portrait": null,
+        "output_resolution": ""
+      }
+    },
+    {
+      "id": 21,
+      "type": "SaveImage",
+      "pos": [
+        -663.4142656250564,
+        -1737.9198408936954
+      ],
+      "size": [
+        392.04588719522644,
+        313.90384891793565
+      ],
+      "flags": {},
+      "order": 28,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 20
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.75",
+        "Node name for S&R": "SaveImage",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.5.1",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "%date:yyyy-MM-dd%/Krea-Turbo_16-9"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "%date:yyyy-MM-dd%/Krea-Turbo_16-9"
+      }
     },
     {
       "id": 91,
@@ -1442,7 +1510,7 @@
           "name": "STRING",
           "type": "STRING",
           "links": [
-            92
+            110
           ]
         }
       ],
@@ -1458,18 +1526,96 @@
       },
       "widgets_values": [
         ""
-      ]
+      ],
+      "widgets_values_named": {
+        "value": ""
+      }
     },
     {
-      "id": 90,
-      "type": "AI2GoPromptBatch",
+      "id": 93,
+      "type": "Power Lora Loader (rgthree)",
       "pos": [
-        -2913.4656260847387,
-        -1773.2777851806868
+        -3320.5142138611127,
+        -1780.6077493285418
       ],
       "size": [
-        853.005520399822,
-        452
+        340.519921875,
+        190
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "name": "model",
+          "type": "MODEL",
+          "link": 107
+        },
+        {
+          "dir": 3,
+          "name": "clip",
+          "type": "CLIP",
+          "link": 96
+        }
+      ],
+      "outputs": [
+        {
+          "dir": 4,
+          "name": "MODEL",
+          "shape": 3,
+          "type": "MODEL",
+          "links": [
+            97
+          ]
+        },
+        {
+          "dir": 4,
+          "name": "CLIP",
+          "shape": 3,
+          "type": "CLIP",
+          "links": [
+            98
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "1.0.2606200020",
+        "Show Strengths": "Single Strength",
+        "Match": "",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        {},
+        {
+          "type": "PowerLoraLoaderHeaderWidget"
+        },
+        {},
+        ""
+      ],
+      "widgets_values_named": {
+        "divider": {},
+        "PowerLoraLoaderHeaderWidget": {
+          "type": "PowerLoraLoaderHeaderWidget"
+        },
+        "➕ Add Lora": ""
+      }
+    },
+    {
+      "id": 102,
+      "type": "ITLPromptBatch",
+      "pos": [
+        -2857.375948047581,
+        -1803.5592293877733
+      ],
+      "size": [
+        666.9831036417118,
+        362
       ],
       "flags": {},
       "order": 19,
@@ -1479,7 +1625,7 @@
           "name": "json_in",
           "shape": 7,
           "type": "STRING",
-          "link": 92
+          "link": 110
         }
       ],
       "outputs": [
@@ -1487,33 +1633,32 @@
           "name": "positive",
           "type": "STRING",
           "links": [
-            91
+            111
           ]
         },
         {
           "name": "negative",
           "type": "STRING",
           "links": [
-            90
+            112
           ]
         },
         {
           "name": "index",
           "type": "INT",
-          "links": []
+          "links": null
         }
       ],
       "properties": {
-        "aux_id": "Little-God1983/ComfyUI-AI2Go-Utils",
-        "ver": "88e60459c436e13005f401a60b7615a91882b507",
-        "Node name for S&R": "AI2GoPromptBatch",
-        "cnr_id": "comfyui-ai2go-utils",
+        "cnr_id": "comfyui-intothelatent-utils",
+        "ver": "136ff90b6e994f6d3a030ad7d390700621abedc1",
+        "Node name for S&R": "ITLPromptBatch",
         "ue_properties": {
           "widget_ue_connectable": {},
           "input_ue_unconnectable": {},
           "version": "7.8"
         },
-        "ai2go_pb": {
+        "itl_pb": {
           "index": 1,
           "reset_index_at_batch_start": true,
           "delete_empty_prompts": true
@@ -1530,7 +1675,15 @@
         null,
         null,
         ""
-      ]
+      ],
+      "widgets_values_named": {
+        "prompts_json": "[{\"positive\":\"Photorealistic image of a beautiful young woman with long wavy auburn hair sitting gracefully on a stone bench in a lush blooming rose garden during soft morning light. She wears an elegant modest cream-colored flowing maxi dress with delicate lace details on the sleeves and a modest high neckline. Her hands are gently resting on her lap, soft serene smile, relaxed and peaceful posture. Vibrant pink and white roses surround her, soft golden sunlight, beautiful bokeh background, ultra-detailed fabric texture, realistic skin, cinematic lighting, masterpiece, best quality, sharp focus, 8k.\",\"negative\":\"\"}]",
+        "index": 1,
+        "reset_index_at_batch_start": true,
+        "delete_empty_prompts": true,
+        "prompt_batch_rows": "",
+        "prompt_batch_status": ""
+      }
     }
   ],
   "links": [
@@ -1703,30 +1856,6 @@
       "VAE"
     ],
     [
-      90,
-      90,
-      1,
-      35,
-      1,
-      "STRING"
-    ],
-    [
-      91,
-      90,
-      0,
-      17,
-      1,
-      "STRING"
-    ],
-    [
-      92,
-      91,
-      0,
-      90,
-      0,
-      "STRING"
-    ],
-    [
       96,
       59,
       0,
@@ -1759,16 +1888,40 @@
       "MODEL"
     ],
     [
-      108,
-      100,
+      110,
+      91,
+      0,
+      102,
+      0,
+      "STRING"
+    ],
+    [
+      111,
+      102,
+      0,
+      17,
+      1,
+      "STRING"
+    ],
+    [
+      112,
+      102,
+      1,
+      35,
+      1,
+      "STRING"
+    ],
+    [
+      113,
+      103,
       0,
       36,
       0,
       "INT"
     ],
     [
-      109,
-      100,
+      114,
+      103,
       1,
       36,
       1,
@@ -1782,8 +1935,8 @@
       "bounding": [
         -2039.047045153804,
         -1812.3762983952433,
-        1344.1546921087931,
-        706.8457338604692
+        1366.9075745899079,
+        848.7803817188513
       ],
       "color": "#3f789e",
       "flags": {}
@@ -1828,13 +1981,13 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.7627768444385763,
+      "scale": 0.6934334949441352,
       "offset": [
-        4552.715588243954,
-        1983.9891538772647
+        4081.0508748114094,
+        2310.3177905437506
       ]
     },
-    "frontendVersion": "1.45.21",
+    "frontendVersion": "1.49.6",
     "workflowRendererVersion": "LG",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,

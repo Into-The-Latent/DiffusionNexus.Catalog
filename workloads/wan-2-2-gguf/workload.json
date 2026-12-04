@@ -1,9 +1,9 @@
 {
   "id": "0d7a24d9-80ae-443b-9ff3-497cd54f5b7b",
   "name": "Wan 2.2 - GGUF",
-  "description": "**Wan2.2 A14B** (Alibaba Wan-AI) \u2014 a mixture-of-experts text/image-to-video model, GGUF quantized (via the calcuis GGUF loader) with the Lightx2v 4-step LoRA for fast sampling.\n\n- Separate high-noise/low-noise expert checkpoints for both text-to-video and image-to-video\n- 4-step LoRA cuts sampling time dramatically versus the full-step schedule\n\nIncludes three workflows by AI Knowledge2Go: **T2V**, **I2V**, and **Extend Video (I2V)**.",
+  "description": "**Wan2.2 A14B** (Alibaba Wan-AI) \u2014 a mixture-of-experts text/image-to-video model, GGUF quantized (via the calcuis GGUF loader) with the Lightx2v 4-step LoRA for fast sampling.\n\n- Separate high-noise/low-noise expert checkpoints for both text-to-video and image-to-video\n- 4-step LoRA cuts sampling time dramatically versus the full-step schedule\n\nIncludes three workflows by Into The Latent: **T2V**, **I2V**, and **Extend Video (I2V)**.",
   "version": 1,
-  "subVersion": 5,
+  "subVersion": 6,
   "isReleaseConfig": true,
   "isLegacy": false,
   "workloadTarget": "Installer",
@@ -59,12 +59,12 @@
     "b3e6754c-a5cc-42a9-8943-cd5fe7581b2f",
     "8a662629-0eeb-41a1-8c28-1916e08e20b9",
     "bb68fb22-52c1-428f-93a3-106e44d8fcf8",
+    "3c83a410-eff3-471b-ba02-2704fa0825f3",
     "22c44679-20c2-4320-bfe7-dc1c9cd66f31",
     "93f9be80-9cdb-4201-a49f-42279aeed9a8",
     "4b770405-17dc-48a8-8572-86edb36cbe41",
     "78c14e45-59d9-475e-a74d-5ba0b1adc493",
-    "1f4b6839-7563-4fa2-abe1-62673530d3ed",
-    "3c83a410-eff3-471b-ba02-2704fa0825f3"
+    "1f4b6839-7563-4fa2-abe1-62673530d3ed"
   ],
   "modelDownloads": [
     {

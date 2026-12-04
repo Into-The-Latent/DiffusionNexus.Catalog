@@ -1,8 +1,8 @@
 {
   "id": "f4a43a27-c8c2-45ee-9147-383d5d7778f7",
   "revision": 0,
-  "last_node_id": 65,
-  "last_link_id": 62,
+  "last_node_id": 66,
+  "last_link_id": 64,
   "nodes": [
     {
       "id": 38,
@@ -42,6 +42,9 @@
       "widgets_values": [
         "4x-UltraSharp.pth"
       ],
+      "widgets_values_named": {
+        "model_name": "4x-UltraSharp.pth"
+      },
       "color": "#2a363b",
       "bgcolor": "#3f5159",
       "shape": 1
@@ -83,6 +86,9 @@
       "widgets_values": [
         "model"
       ],
+      "widgets_values_named": {
+        "Constant": "model"
+      },
       "color": "#223",
       "bgcolor": "#335"
     },
@@ -123,6 +129,9 @@
       "widgets_values": [
         "vae"
       ],
+      "widgets_values_named": {
+        "Constant": "vae"
+      },
       "color": "#322",
       "bgcolor": "#533"
     },
@@ -163,6 +172,9 @@
       "widgets_values": [
         "PosPrompt"
       ],
+      "widgets_values_named": {
+        "Constant": "PosPrompt"
+      },
       "color": "#332922",
       "bgcolor": "#593930"
     },
@@ -203,6 +215,9 @@
       "widgets_values": [
         "NegPrompt"
       ],
+      "widgets_values_named": {
+        "Constant": "NegPrompt"
+      },
       "color": "#332922",
       "bgcolor": "#593930"
     },
@@ -267,7 +282,25 @@
             "url": "/api/view?filename=rgthree.compare._temp_tvxuj_00004_.png&type=temp&subfolder=&rand=0.6796904831343877"
           }
         ]
-      ]
+      ],
+      "widgets_values_named": {
+        "rgthree_comparer": {
+          "images": [
+            {
+              "name": "A",
+              "selected": true,
+              "url": "/api/view?filename=rgthree.compare._temp_tvxuj_00003_.png&type=temp&subfolder=&rand=0.7288067031952855",
+              "img": {}
+            },
+            {
+              "name": "B",
+              "selected": true,
+              "url": "/api/view?filename=rgthree.compare._temp_tvxuj_00004_.png&type=temp&subfolder=&rand=0.6796904831343877",
+              "img": {}
+            }
+          ]
+        }
+      }
     },
     {
       "id": 17,
@@ -314,6 +347,9 @@
       "widgets_values": [
         "Photorealistic 8k cinematic masterpiece of Jinx and matte black lipstick,wearing masterfully detailed dark gunmetal and deep crimson medieval armor with gold filigree and realistic battle wear, sword on her back.\nThree-quarter view, slightly low heroic angle\nStanding in the ruins of an ancient cathedral.\nDramatic god rays, cold blue stained-glass light, floating dust.\nHand on the sword hilt, piercing stare straight into camera."
       ],
+      "widgets_values_named": {
+        "text": "Photorealistic 8k cinematic masterpiece of Jinx and matte black lipstick,wearing masterfully detailed dark gunmetal and deep crimson medieval armor with gold filigree and realistic battle wear, sword on her back.\nThree-quarter view, slightly low heroic angle\nStanding in the ruins of an ancient cathedral.\nDramatic god rays, cold blue stained-glass light, floating dust.\nHand on the sword hilt, piercing stare straight into camera."
+      },
       "color": "#232",
       "bgcolor": "#353"
     },
@@ -353,7 +389,10 @@
       },
       "widgets_values": [
         "qwen_image_vae.safetensors"
-      ]
+      ],
+      "widgets_values_named": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
     },
     {
       "id": 59,
@@ -393,7 +432,12 @@
         "qwen3vl_4b_fp8_scaled.safetensors",
         "krea2",
         "default"
-      ]
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+        "type": "krea2",
+        "device": "default"
+      }
     },
     {
       "id": 55,
@@ -468,7 +512,20 @@
         },
         {},
         ""
-      ]
+      ],
+      "widgets_values_named": {
+        "divider": {},
+        "PowerLoraLoaderHeaderWidget": {
+          "type": "PowerLoraLoaderHeaderWidget"
+        },
+        "lora_1": {
+          "on": false,
+          "lora": "Jinx_Arcane_Season_1_LoRA_Z_Image_Turbo.safetensors",
+          "strength": 1,
+          "strengthTwo": null
+        },
+        "➕ Add Lora": ""
+      }
     },
     {
       "id": 22,
@@ -508,6 +565,9 @@
       "widgets_values": [
         "clip"
       ],
+      "widgets_values_named": {
+        "Constant": "clip"
+      },
       "color": "#432",
       "bgcolor": "#653"
     },
@@ -553,6 +613,9 @@
       "widgets_values": [
         "clip"
       ],
+      "widgets_values_named": {
+        "Constant": "clip"
+      },
       "color": "#432",
       "bgcolor": "#653"
     },
@@ -598,6 +661,9 @@
       "widgets_values": [
         "model"
       ],
+      "widgets_values_named": {
+        "Constant": "model"
+      },
       "color": "#223",
       "bgcolor": "#335"
     },
@@ -643,6 +709,9 @@
       "widgets_values": [
         "vae"
       ],
+      "widgets_values_named": {
+        "Constant": "vae"
+      },
       "color": "#322",
       "bgcolor": "#533"
     },
@@ -777,7 +846,30 @@
         true,
         false,
         1
-      ]
+      ],
+      "widgets_values_named": {
+        "upscale_by": 2,
+        "seed": 100830098832258,
+        "control_after_generate": "randomize",
+        "steps": 9,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 0.15,
+        "mode_type": "Linear",
+        "tile_width": 1024,
+        "tile_height": 1024,
+        "mask_blur": 8,
+        "tile_padding": 32,
+        "seam_fix_mode": "None",
+        "seam_fix_denoise": 1,
+        "seam_fix_width": 64,
+        "seam_fix_mask_blur": 8,
+        "seam_fix_padding": 16,
+        "force_uniform_tiles": true,
+        "tiled_decode": false,
+        "batch_size": 1
+      }
     },
     {
       "id": 21,
@@ -819,7 +911,10 @@
       },
       "widgets_values": [
         "%date:yyyy-MM-dd%/Krea-Turbo"
-      ]
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "%date:yyyy-MM-dd%/Krea-Turbo"
+      }
     },
     {
       "id": 42,
@@ -861,7 +956,10 @@
       },
       "widgets_values": [
         "%date:yyyy-MM-dd%/KT-Upscale"
-      ]
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "%date:yyyy-MM-dd%/KT-Upscale"
+      }
     },
     {
       "id": 35,
@@ -908,6 +1006,9 @@
       "widgets_values": [
         ""
       ],
+      "widgets_values_named": {
+        "text": ""
+      },
       "color": "#322",
       "bgcolor": "#533"
     },
@@ -975,8 +1076,11 @@
         }
       },
       "widgets_values": [
-        "# Workflow by Into The Latent\nFormerly AIKnowledge2Go\n\n*Content Creator*\n## Contact\n\n- **YouTube:** [Into The Latent](https://www.youtube.com/@IntoTheLatent)\n- **Patreon:** [AIKnowledgeCentral](https://patreon.com/AIKnowledgeCentral)\n- **Book an appointment:** [1hr 1-on-1 Stable Diffusion](https://koalendar.com/e/1hr-1-on-1-stable-diffusion)\n- **Email:** BeyondMatrixDevelopments@gmail.com\n- **Civitai:** [AIknowlege2go](https://civitai.com/user/AIknowlege2go)"
+        "# Workflow by Into The Latent\nFormerly AIKnowledge2Go\n\n*Content Creator*\n## Contact\n\n- **YouTube:** [Into The Latent](https://www.youtube.com/@IntoTheLatent)\n- **Patreon:** [AIKnowledgeCentral](https://patreon.com/AIKnowledgeCentral)\n- **Book an appointment:** [1hr 1-on-1 Stable Diffusion](https://koalendar.com/e/1hr-1-on-1-stable-diffusion)\n- **Email:** BeyondMatrixDevelopments@gmail.com\n- **Civitai:** [Into the Latent](https://civitai.com/user/Into_The_Latent)\n- **Link tree:** [All my Links](https://linktr.ee/intothelatent)\n"
       ],
+      "widgets_values_named": {
+        "text": "# Workflow by Into The Latent\nFormerly AIKnowledge2Go\n\n*Content Creator*\n## Contact\n\n- **YouTube:** [Into The Latent](https://www.youtube.com/@IntoTheLatent)\n- **Patreon:** [AIKnowledgeCentral](https://patreon.com/AIKnowledgeCentral)\n- **Book an appointment:** [1hr 1-on-1 Stable Diffusion](https://koalendar.com/e/1hr-1-on-1-stable-diffusion)\n- **Email:** BeyondMatrixDevelopments@gmail.com\n- **Civitai:** [Into the Latent](https://civitai.com/user/Into_The_Latent)\n- **Link tree:** [All my Links](https://linktr.ee/intothelatent)\n"
+      },
       "color": "#432",
       "bgcolor": "#653"
     },
@@ -1017,7 +1121,10 @@
       },
       "widgets_values": [
         "krea2_turbo-Q3_K_S.gguf"
-      ]
+      ],
+      "widgets_values_named": {
+        "gguf_name": "krea2_turbo-Q3_K_S.gguf"
+      }
     },
     {
       "id": 16,
@@ -1056,6 +1163,9 @@
       "widgets_values": [
         "vae"
       ],
+      "widgets_values_named": {
+        "Constant": "vae"
+      },
       "color": "#322",
       "bgcolor": "#533"
     },
@@ -1096,6 +1206,9 @@
       "widgets_values": [
         "model"
       ],
+      "widgets_values_named": {
+        "Constant": "model"
+      },
       "color": "#223",
       "bgcolor": "#335"
     },
@@ -1146,8 +1259,7 @@
           "version": "7.5.1",
           "input_ue_unconnectable": {}
         }
-      },
-      "widgets_values": []
+      }
     },
     {
       "id": 37,
@@ -1213,7 +1325,16 @@
         "euler",
         "simple",
         1
-      ]
+      ],
+      "widgets_values_named": {
+        "seed": 710853062546511,
+        "control_after_generate": "randomize",
+        "steps": 8,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1
+      }
     },
     {
       "id": 36,
@@ -1236,7 +1357,7 @@
           "widget": {
             "name": "width"
           },
-          "link": 61
+          "link": 63
         },
         {
           "name": "height",
@@ -1244,7 +1365,7 @@
           "widget": {
             "name": "height"
           },
-          "link": 62
+          "link": 64
         }
       ],
       "outputs": [
@@ -1268,10 +1389,15 @@
         }
       },
       "widgets_values": [
-        1008,
-        1008,
+        864,
+        1152,
         1
-      ]
+      ],
+      "widgets_values_named": {
+        "width": 864,
+        "height": 1152,
+        "batch_size": 1
+      }
     },
     {
       "id": 45,
@@ -1317,6 +1443,9 @@
       "widgets_values": [
         "PosPrompt"
       ],
+      "widgets_values_named": {
+        "Constant": "PosPrompt"
+      },
       "color": "#332922",
       "bgcolor": "#593930"
     },
@@ -1364,19 +1493,22 @@
       "widgets_values": [
         "NegPrompt"
       ],
+      "widgets_values_named": {
+        "Constant": "NegPrompt"
+      },
       "color": "#332922",
       "bgcolor": "#593930"
     },
     {
-      "id": 65,
-      "type": "AI2GoResolutionSelector",
+      "id": 66,
+      "type": "ITLResolutionSelector",
       "pos": [
-        -1553.0500367646464,
-        -1374.6502730598727
+        -1547.8914615918657,
+        -1371.7137325534134
       ],
       "size": [
-        272.4322265625,
-        252
+        270,
+        300
       ],
       "flags": {},
       "order": 14,
@@ -1387,34 +1519,51 @@
           "name": "width",
           "type": "INT",
           "links": [
-            61
+            63
           ]
         },
         {
           "name": "height",
           "type": "INT",
           "links": [
-            62
+            64
           ]
         }
       ],
       "properties": {
-        "aux_id": "Little-God1983/ComfyUI-AI2Go-Utils",
-        "ver": "23769a02fa29adf9f96fe7738436cb1102d5501e",
-        "Node name for S&R": "AI2GoResolutionSelector"
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "cnr_id": "comfyui-intothelatent-utils",
+        "ver": "136ff90b6e994f6d3a030ad7d390700621abedc1",
+        "Node name for S&R": "ITLResolutionSelector"
       },
       "widgets_values": [
         "default",
         "megapixel",
-        "1:1 (Square)",
+        "4:3 (Standard)",
         1,
-        1000,
-        1000,
+        864,
+        1152,
         8,
-        "landscape",
+        "portrait",
         null,
         ""
-      ]
+      ],
+      "widgets_values_named": {
+        "profile": "default",
+        "resolution_mode": "megapixel",
+        "aspect_ratio": "4:3 (Standard)",
+        "megapixels": 1,
+        "width": 864,
+        "height": 1152,
+        "snap_multiple": 8,
+        "orientation": "portrait",
+        "⟷ Orientation: Portrait": null,
+        "output_resolution": ""
+      }
     }
   ],
   "links": [
@@ -1619,16 +1768,16 @@
       "MODEL"
     ],
     [
-      61,
-      65,
+      63,
+      66,
       0,
       36,
       0,
       "INT"
     ],
     [
-      62,
-      65,
+      64,
+      66,
       1,
       36,
       1,
@@ -1642,8 +1791,8 @@
       "bounding": [
         -2039.047045153804,
         -1812.3762983952433,
-        1344.1546921087931,
-        706.8457338604692
+        1335.2743921756835,
+        758.943511535063
       ],
       "color": "#3f789e",
       "flags": {}
@@ -1688,13 +1837,13 @@
   "config": {},
   "extra": {
     "ds": {
-      "scale": 0.7627768444385489,
+      "scale": 0.573085533011682,
       "offset": [
-        3365.749298289355,
-        2062.2638892553114
+        3582.649767977326,
+        2258.86776329531
       ]
     },
-    "frontendVersion": "1.45.21",
+    "frontendVersion": "1.49.6",
     "workflowRendererVersion": "LG",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,
