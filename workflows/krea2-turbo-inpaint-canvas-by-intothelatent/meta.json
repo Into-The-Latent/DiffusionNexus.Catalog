@@ -1,0 +1,9 @@
+{
+  "id": "257e4c0a-31f5-477e-9e6a-618eeb75260e",
+  "name": "Krea2-Turbo-Inpaint Canvas by IntoTheLatent",
+  "version": 1,
+  "subVersion": 0,
+  "workloads": [
+    "0b64e913-d0f0-4e06-83bb-39a37a611b30"
+  ]
+}

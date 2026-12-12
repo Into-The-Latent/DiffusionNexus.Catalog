@@ -1,0 +1,137 @@
+{
+  "id": "0b64e913-d0f0-4e06-83bb-39a37a611b30",
+  "name": "Inpaint Krea2",
+  "description": "**Krea 2 Turbo inpainting** with the **Inpaint Canvas** editor: paint, click or type what to change, and only that spot is redrawn. Everything else stays pixel for pixel the original.\n\n- Inpaint Canvas: a full editor inside ComfyUI with layers, brush, lasso, magic wand, object selection (SAM2), select by text (SAM3) and before / after\n- Krea 2 AnyPaint LoRA for clean, matching fills\n- One model size for every card: the official 13.5 GB INT8 ConvRot file, best on 16 GB or more\n- Krea 2: non-commercial license\n\nIncludes the workflow `Krea2-Turbo-Inpaint Canvas` by **IntoTheLatent**.",
+  "version": 1,
+  "subVersion": 0,
+  "isReleaseConfig": true,
+  "isLegacy": false,
+  "workloadTarget": "Installer",
+  "workflowType": "Image",
+  "thumbnail": "thumbnail.webp",
+  "repository": {
+    "type": "ComfyUI",
+    "repositoryUrl": "https://github.com/comfyanonymous/ComfyUI",
+    "branch": "",
+    "commitHash": ""
+  },
+  "python": {
+    "pythonVersion": "3.12",
+    "interpreterPathOverride": "",
+    "pythonSource": "Auto",
+    "minimumPatchVersion": "",
+    "createVirtualEnvironment": true,
+    "createVramSettings": false,
+    "virtualEnvironmentName": "venv",
+    "installTriton": true,
+    "installSageAttention": true
+  },
+  "torch": {
+    "torchVersion": "2.11.0",
+    "cudaVersion": "13.0",
+    "indexUrl": ""
+  },
+  "paths": {
+    "rootDirectory": "",
+    "defaultModelDownloadDirectory": "",
+    "logFileName": "install.log",
+    "defaultDiffusionModelFolder": "",
+    "defaultLoraFolder": "",
+    "defaultVAEFolder": "",
+    "defaultCheckpointFolder": "",
+    "defaultEmbeddingFolder": "",
+    "defaultUpscalerFolder": "",
+    "defaultControlNetFolder": "",
+    "defaultTextEncoderFolder": "",
+    "defaultClipFolder": "",
+    "defaultClipVisionFolder": "",
+    "coreModelsDirectory": ""
+  },
+  "vram": {
+    "vramProfiles": ""
+  },
+  "installLamaCpp": false,
+  "selectedLamaCppWheelId": null,
+  "gitRepositories": [
+    "69237165-8278-4b8d-8c92-4deed3deeab7",
+    "67342534-6266-4f50-b6f5-e384adc2b86b",
+    "8f9f0e0c-e482-455c-bd94-b1b2fd317b6d",
+    "f8d25dcf-1974-4ce5-b324-2c22a0955252",
+    "bb68fb22-52c1-428f-93a3-106e44d8fcf8",
+    "22c44679-20c2-4320-bfe7-dc1c9cd66f31"
+  ],
+  "modelDownloads": [
+    {
+      "id": "9a8971bd-3a10-4b86-bdce-0e269822e84d",
+      "name": "krea2_turbo_int8_convrot",
+      "downloadLinks": [
+        {
+          "id": "d1969327-c4fc-4dfb-82a4-54c07d084606",
+          "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_int8_convrot.safetensors",
+          "vramProfile": null,
+          "destination": "",
+          "enabled": true
+        }
+      ],
+      "url": "",
+      "destination": "models/diffusion_models",
+      "vramProfile": "VRAM_16GB",
+      "enabled": true,
+      "isPlaceholder": false
+    },
+    {
+      "id": "2328ff5f-f1ee-420e-a134-e346f9fed13d",
+      "name": "qwen3vl_4b_fp8_scaled",
+      "downloadLinks": [
+        {
+          "id": "d17fe05e-37ff-4de3-be3d-3a23384d21b0",
+          "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors",
+          "vramProfile": null,
+          "destination": "",
+          "enabled": true
+        }
+      ],
+      "url": "",
+      "destination": "models/text_encoders",
+      "vramProfile": "VRAM_16GB",
+      "enabled": true,
+      "isPlaceholder": false
+    },
+    {
+      "id": "46f045e1-d823-4157-b60b-3e0246766b7a",
+      "name": "qwen_image_vae",
+      "downloadLinks": [
+        {
+          "id": "f70e7b2e-2966-4b34-917b-5cd81430207b",
+          "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors",
+          "vramProfile": null,
+          "destination": "",
+          "enabled": true
+        }
+      ],
+      "url": "",
+      "destination": "models/vae",
+      "vramProfile": "VRAM_16GB",
+      "enabled": true,
+      "isPlaceholder": false
+    },
+    {
+      "id": "dc71a863-a679-4ac5-8f86-7c20313276f8",
+      "name": "krea2_anypaint_rank32",
+      "downloadLinks": [
+        {
+          "id": "d45b0907-a165-40fe-a4da-da92e89897cf",
+          "url": "https://huggingface.co/yijunwang2/krea2-anypaint/resolve/main/krea2_anypaint_rank32.safetensors",
+          "vramProfile": null,
+          "destination": "",
+          "enabled": true
+        }
+      ],
+      "url": "",
+      "destination": "models/loras",
+      "vramProfile": "VRAM_16GB",
+      "enabled": true,
+      "isPlaceholder": false
+    }
+  ]
+}

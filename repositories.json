@@ -246,5 +246,37 @@
     "priority": 2,
     "installRequirements": true,
     "additionalPipPackages": null
+  },
+  {
+    "id": "69237165-8278-4b8d-8c92-4deed3deeab7",
+    "url": "https://github.com/DenRakEiw/ComfyUI-InpaintCanvas",
+    "name": "ComfyUI-InpaintCanvas",
+    "priority": 5,
+    "installRequirements": true,
+    "additionalPipPackages": null
+  },
+  {
+    "id": "67342534-6266-4f50-b6f5-e384adc2b86b",
+    "url": "https://github.com/alexw5702-afk/krea2-anypaint",
+    "name": "krea2-anypaint",
+    "priority": 5,
+    "installRequirements": true,
+    "additionalPipPackages": null
+  },
+  {
+    "id": "8f9f0e0c-e482-455c-bd94-b1b2fd317b6d",
+    "url": "https://github.com/kijai/ComfyUI-segment-anything-2",
+    "name": "ComfyUI-segment-anything-2",
+    "priority": 5,
+    "installRequirements": true,
+    "additionalPipPackages": null
+  },
+  {
+    "id": "f8d25dcf-1974-4ce5-b324-2c22a0955252",
+    "url": "https://github.com/1038lab/ComfyUI-RMBG",
+    "name": "ComfyUI-RMBG",
+    "priority": 5,
+    "installRequirements": true,
+    "additionalPipPackages": null
   }
 ]
