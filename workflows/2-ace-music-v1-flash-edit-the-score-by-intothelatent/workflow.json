@@ -1,0 +1,1823 @@
+{
+  "id": "c8b55cea-7bb5-40b6-9e1c-07d3f6bbd98a",
+  "revision": 0,
+  "last_node_id": 15,
+  "last_link_id": 16,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        1894,
+        98
+      ],
+      "size": [
+        520,
+        300
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "value",
+          "locked": null,
+          "name": "value",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "STRING",
+          "locked": null,
+          "name": "STRING",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            2
+          ]
+        }
+      ],
+      "title": "Caption (how it should sound)",
+      "widgets_values": [
+        "A tender indie folk song, 84 BPM, 4/4, C major, English-language vocals. Lead is a soft, close, slightly husky male voice, joined by a quiet female harmony in the chorus. Fingerpicked nylon guitar, cello, soft piano, brushed percussion and a hint of room noise. The verse is very intimate, the chorus opens gently with cello and harmonies. Honest, dry, warm recording."
+      ],
+      "widgets_values_named": {
+        "value": "A tender indie folk song, 84 BPM, 4/4, C major, English-language vocals. Lead is a soft, close, slightly husky male voice, joined by a quiet female harmony in the chorus. Fingerpicked nylon guitar, cello, soft piano, brushed percussion and a hint of room noise. The verse is very intimate, the chorus opens gently with cello and harmonies. Honest, dry, warm recording."
+      }
+    },
+    {
+      "id": 2,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        1894,
+        454
+      ],
+      "size": [
+        520,
+        420
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "value",
+          "locked": null,
+          "name": "value",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "STRING",
+          "locked": null,
+          "name": "STRING",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            3
+          ]
+        }
+      ],
+      "title": "Lyrics",
+      "widgets_values": [
+        "[Intro - fingerpicked guitar]\n\n[Verse]\nWe folded all our letters into little paper boats\nAnd set them on the river in our winter coats\nYou said that one would make it to the sea\nI still look for your handwriting in everything I see\n\n[Chorus]\nRow, little paper boat, row\nCarry the things that I never let you know\nOver the water and under the snow\nRow, little paper boat, row\n\n[Outro - cello]\n"
+      ],
+      "widgets_values_named": {
+        "value": "[Intro - fingerpicked guitar]\n\n[Verse]\nWe folded all our letters into little paper boats\nAnd set them on the river in our winter coats\nYou said that one would make it to the sea\nI still look for your handwriting in everything I see\n\n[Chorus]\nRow, little paper boat, row\nCarry the things that I never let you know\nOver the water and under the snow\nRow, little paper boat, row\n\n[Outro - cello]\n"
+      }
+    },
+    {
+      "id": 3,
+      "type": "PrimitiveFloat",
+      "pos": [
+        1894,
+        930
+      ],
+      "size": [
+        520,
+        80
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {
+        "Node name for S&R": "PrimitiveFloat"
+      },
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "value",
+          "locked": null,
+          "name": "value",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "FLOAT",
+          "locked": null,
+          "name": "FLOAT",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            4
+          ]
+        }
+      ],
+      "title": "Longest length in seconds",
+      "widgets_values": [
+        60
+      ],
+      "widgets_values_named": {
+        "value": 60
+      }
+    },
+    {
+      "id": 4,
+      "type": "SeedNode",
+      "pos": [
+        1894,
+        1066
+      ],
+      "size": [
+        520,
+        90
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {
+        "Node name for S&R": "SeedNode"
+      },
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "seed",
+          "locked": null,
+          "name": "seed",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "seed",
+          "locked": null,
+          "name": "seed",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            5,
+            12
+          ]
+        }
+      ],
+      "title": "Seed (a new one = a new version)",
+      "widgets_values": [
+        8501,
+        "randomize"
+      ],
+      "widgets_values_named": {
+        "seed": 8501,
+        "control_after_generate": "randomize"
+      }
+    },
+    {
+      "id": 5,
+      "type": "CheckpointLoaderSimple",
+      "pos": [
+        666,
+        98
+      ],
+      "size": [
+        440,
+        120
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {
+        "Node name for S&R": "CheckpointLoaderSimple"
+      },
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "ckpt_name",
+          "locked": null,
+          "name": "ckpt_name",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMBO",
+          "widget": {
+            "name": "ckpt_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "MODEL",
+          "locked": null,
+          "name": "MODEL",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "MODEL",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            8
+          ]
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "CLIP",
+          "locked": null,
+          "name": "CLIP",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "CLIP",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            1
+          ]
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "VAE",
+          "locked": null,
+          "name": "VAE",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "VAE",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            14
+          ]
+        }
+      ],
+      "widgets_values": [
+        "ace_music_v1_flash_bf16.safetensors"
+      ],
+      "widgets_values_named": {
+        "ckpt_name": "ace_music_v1_flash_bf16.safetensors"
+      }
+    },
+    {
+      "id": 6,
+      "type": "TextEncodeAceMusicFlash",
+      "pos": [
+        2498,
+        98
+      ],
+      "size": [
+        460,
+        720
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {
+        "Node name for S&R": "TextEncodeAceMusicFlash"
+      },
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "clip",
+          "locked": null,
+          "name": "clip",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "CLIP",
+          "pos": null,
+          "link": 1
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "caption",
+          "locked": null,
+          "name": "caption",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "widget": {
+            "name": "caption"
+          },
+          "link": 2
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "lyrics",
+          "locked": null,
+          "name": "lyrics",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "widget": {
+            "name": "lyrics"
+          },
+          "link": 3
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "duration",
+          "locked": null,
+          "name": "duration",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "widget": {
+            "name": "duration"
+          },
+          "link": 4
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "seed",
+          "locked": null,
+          "name": "seed",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 5
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "generate missing ABC",
+          "locked": null,
+          "name": "use_abc",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "use_abc"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "Plan mode",
+          "locked": null,
+          "name": "plan_mode",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "plan_mode"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "plan_temperature",
+          "locked": null,
+          "name": "plan_mode.plan_temperature",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "plan_mode.plan_temperature"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "plan_top_k",
+          "locked": null,
+          "name": "plan_mode.plan_top_k",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "plan_mode.plan_top_k"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "plan_top_p",
+          "locked": null,
+          "name": "plan_mode.plan_top_p",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "plan_mode.plan_top_p"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "plan_repetition_penalty",
+          "locked": null,
+          "name": "plan_mode.plan_repetition_penalty",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "plan_mode.plan_repetition_penalty"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "plan_penalty_window",
+          "locked": null,
+          "name": "plan_mode.plan_penalty_window",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "plan_mode.plan_penalty_window"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "abc",
+          "locked": null,
+          "name": "abc",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "STRING",
+          "widget": {
+            "name": "abc"
+          },
+          "link": 16
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "music_temperature",
+          "locked": null,
+          "name": "music_temperature",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "music_temperature"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "music_top_k",
+          "locked": null,
+          "name": "music_top_k",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "music_top_k"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "music_top_p",
+          "locked": null,
+          "name": "music_top_p",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "music_top_p"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "music_repetition_penalty",
+          "locked": null,
+          "name": "music_repetition_penalty",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "music_repetition_penalty"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "music_penalty_window",
+          "locked": null,
+          "name": "music_penalty_window",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "music_penalty_window"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "abc_temperature",
+          "locked": null,
+          "name": "abc_temperature",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "abc_temperature"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "abc_top_k",
+          "locked": null,
+          "name": "abc_top_k",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "abc_top_k"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "abc_top_p",
+          "locked": null,
+          "name": "abc_top_p",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "abc_top_p"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "abc_repetition_penalty",
+          "locked": null,
+          "name": "abc_repetition_penalty",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "FLOAT",
+          "widget": {
+            "name": "abc_repetition_penalty"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "abc_penalty_window",
+          "locked": null,
+          "name": "abc_penalty_window",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "abc_penalty_window"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "loop_depth",
+          "locked": null,
+          "name": "loop_depth",
+          "nameLocked": null,
+          "removable": null,
+          "shape": 7,
+          "type": "INT",
+          "widget": {
+            "name": "loop_depth"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "CONDITIONING",
+          "locked": null,
+          "name": "CONDITIONING",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "CONDITIONING",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            7,
+            9
+          ]
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "seconds",
+          "locked": null,
+          "name": "seconds",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            6
+          ]
+        }
+      ],
+      "title": "Write the music",
+      "widgets_values": [
+        "",
+        "",
+        60,
+        8501,
+        "fixed",
+        false,
+        "generate",
+        1,
+        30,
+        0.9,
+        1,
+        0,
+        "",
+        1,
+        100,
+        0.95,
+        1.2,
+        50,
+        0.7,
+        30,
+        0.9,
+        1.005,
+        100,
+        3
+      ],
+      "widgets_values_named": {
+        "caption": "",
+        "lyrics": "",
+        "duration": 60,
+        "seed": 8501,
+        "control_after_generate": "fixed",
+        "use_abc": false,
+        "plan_mode": "generate",
+        "plan_mode.plan_temperature": 1,
+        "plan_mode.plan_top_k": 30,
+        "plan_mode.plan_top_p": 0.9,
+        "plan_mode.plan_repetition_penalty": 1,
+        "plan_mode.plan_penalty_window": 0,
+        "abc": "",
+        "music_temperature": 1,
+        "music_top_k": 100,
+        "music_top_p": 0.95,
+        "music_repetition_penalty": 1.2,
+        "music_penalty_window": 50,
+        "abc_temperature": 0.7,
+        "abc_top_k": 30,
+        "abc_top_p": 0.9,
+        "abc_repetition_penalty": 1.005,
+        "abc_penalty_window": 100,
+        "loop_depth": 3
+      }
+    },
+    {
+      "id": 7,
+      "type": "ConditioningZeroOut",
+      "pos": [
+        3042,
+        264
+      ],
+      "size": [
+        340,
+        50
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {
+        "Node name for S&R": "ConditioningZeroOut"
+      },
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "conditioning",
+          "locked": null,
+          "name": "conditioning",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "CONDITIONING",
+          "pos": null,
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "CONDITIONING",
+          "locked": null,
+          "name": "CONDITIONING",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "CONDITIONING",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "EmptyAceMusicFlashLatentAudio",
+      "pos": [
+        3042,
+        98
+      ],
+      "size": [
+        340,
+        110
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {
+        "Node name for S&R": "EmptyAceMusicFlashLatentAudio"
+      },
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "seconds",
+          "locked": null,
+          "name": "seconds",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "widget": {
+            "name": "seconds"
+          },
+          "link": 6
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "batch_size",
+          "locked": null,
+          "name": "batch_size",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "batch_size"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "LATENT",
+          "locked": null,
+          "name": "LATENT",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "LATENT",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            11
+          ]
+        }
+      ],
+      "widgets_values": [
+        60,
+        1
+      ],
+      "widgets_values_named": {
+        "seconds": 60,
+        "batch_size": 1
+      }
+    },
+    {
+      "id": 9,
+      "type": "KSampler",
+      "pos": [
+        3042,
+        370
+      ],
+      "size": [
+        340,
+        330
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "model",
+          "locked": null,
+          "name": "model",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "MODEL",
+          "pos": null,
+          "link": 8
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "seed",
+          "locked": null,
+          "name": "seed",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 12
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "steps",
+          "locked": null,
+          "name": "steps",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "cfg",
+          "locked": null,
+          "name": "cfg",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "sampler_name",
+          "locked": null,
+          "name": "sampler_name",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "scheduler",
+          "locked": null,
+          "name": "scheduler",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "positive",
+          "locked": null,
+          "name": "positive",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "CONDITIONING",
+          "pos": null,
+          "link": 9
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "negative",
+          "locked": null,
+          "name": "negative",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "CONDITIONING",
+          "pos": null,
+          "link": 10
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "latent_image",
+          "locked": null,
+          "name": "latent_image",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "LATENT",
+          "pos": null,
+          "link": 11
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "denoise",
+          "locked": null,
+          "name": "denoise",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "FLOAT",
+          "widget": {
+            "name": "denoise"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "LATENT",
+          "locked": null,
+          "name": "LATENT",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "LATENT",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            13
+          ]
+        }
+      ],
+      "widgets_values": [
+        8501,
+        "fixed",
+        15,
+        1,
+        "ab3",
+        "simple",
+        1
+      ],
+      "widgets_values_named": {
+        "seed": 8501,
+        "control_after_generate": "fixed",
+        "steps": 15,
+        "cfg": 1,
+        "sampler_name": "ab3",
+        "scheduler": "simple",
+        "denoise": 1
+      }
+    },
+    {
+      "id": 10,
+      "type": "VAEDecodeAudio",
+      "pos": [
+        3042,
+        756
+      ],
+      "size": [
+        340,
+        60
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {
+        "Node name for S&R": "VAEDecodeAudio"
+      },
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "samples",
+          "locked": null,
+          "name": "samples",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "LATENT",
+          "pos": null,
+          "link": 13
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "vae",
+          "locked": null,
+          "name": "vae",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "VAE",
+          "pos": null,
+          "link": 14
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "AUDIO",
+          "locked": null,
+          "name": "AUDIO",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "AUDIO",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "SaveAudioAdvanced",
+      "pos": [
+        3466,
+        98
+      ],
+      "size": [
+        460,
+        170
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {},
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "audio",
+          "locked": null,
+          "name": "audio",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "AUDIO",
+          "pos": null,
+          "link": 15
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "filename_prefix",
+          "locked": null,
+          "name": "filename_prefix",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "format",
+          "locked": null,
+          "name": "format",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "COMFY_DYNAMICCOMBO_V3",
+          "widget": {
+            "name": "format"
+          },
+          "link": null
+        },
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "audioUI",
+          "locked": null,
+          "name": "audioUI",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "AUDIO_UI",
+          "widget": {
+            "name": "audioUI"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "audio",
+          "locked": null,
+          "name": "audio",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "AUDIO",
+          "pos": null,
+          "slot_index": null,
+          "links": null
+        }
+      ],
+      "title": "Save the song",
+      "widgets_values": [
+        "audio/%date:yyyy-MM-dd%/ACE-Music-V1-Flash-Score",
+        "flac"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "audio/%date:yyyy-MM-dd%/ACE-Music-V1-Flash-Score",
+        "format": "flac"
+      }
+    },
+    {
+      "id": 12,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        1190,
+        98
+      ],
+      "size": [
+        620,
+        900
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "inputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "value",
+          "locked": null,
+          "name": "value",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "color_off": null,
+          "color_on": null,
+          "dir": null,
+          "label": null,
+          "localized_name": "STRING",
+          "locked": null,
+          "name": "STRING",
+          "nameLocked": null,
+          "removable": null,
+          "shape": null,
+          "type": "STRING",
+          "pos": null,
+          "slot_index": null,
+          "links": [
+            16
+          ]
+        }
+      ],
+      "title": "Score (paste and edit it here)",
+      "widgets_values": [
+        "X:1\nT:\nM:2/4\nL:1/16\nQ:1/4=86\nV: Vocal clef=treble name=\"Vocal Melody\" snm=\"Vocal\"\nV: Ins clef=treble name=\"Ins Melody\" snm=\"Inst.\"\nK:C\n% intro\nV: Vocal\n\"C\"z8|\"C\"z8|\"C\"z8|\"C\"z8|\nV: Ins\nC2E3CG,E-|E2E3CG,E-|E2E3CG,E-|E2E2G,A,C2|\nV: Vocal\n\"C\"z8|\"C\"z8|\"Am7\"z8|\"Am7\"z8|\nV: Ins\nC8-|C4D4|E8-|E4G4|\nV: Vocal\n\"F\"z8|\"F\"z8|\"C\"z8|\"C\"z6G2|\nV: Ins\nA,8-|A,4G,4|C8-|C6z2|\n% verse\nV: Vocal\n\"C\"G2GG2G2G-|\"C\"G2E2D2C2|\"Am\"DE2E3DE-|\"Am\"E2z4zC|\nV: Ins\nZ4|\nV: Vocal\n\"F\"DE2E3EE-|\"F\"ED3DC3|\"G\"D4E3D-|\"G\"D2z4zC|\nV: Ins\nZ4|\nV: Vocal\n\"C\"G2GG3G2|\"C\"G2G2\"G/B\"AB2c-|\"Am\"c3z4z|\"Am\"z4C2C2|\nV: Ins\nZ4|\nV: Vocal\n\"F\"D2EE2E2E-|\"F\"ED2z4C|\"G\"DE2E2D3|\"G\"D2z6|\nV: Ins\nZ4|\n% chorus\nV: Vocal\n\"C\"c8|\"C\"z2cc\"G/B\"d2e2|\"Am\"A4e4-|\"Am\"e4\"G6\"d4|\nV: Ins\nZ4|\nV: Vocal\n\"F\"c4cccc-|\"F\"c3zAG3|\"G\"AG2G2A2E-|\"G\"E2z6|\nV: Ins\nZ4|\nV: Vocal\n\"C\"c3c3cc-|\"C\"c2c2\"G/B\"d2e2|\"Am\"A4e4-|\"Am\"e4\"G6\"d4|\nV: Ins\nZ4|\nV: Vocal\n\"F\"c4cccc-|\"G\"c3zB4|\"C\"c2z6|\nV: Ins\nZ3|\n"
+      ],
+      "widgets_values_named": {
+        "value": "X:1\nT:\nM:2/4\nL:1/16\nQ:1/4=86\nV: Vocal clef=treble name=\"Vocal Melody\" snm=\"Vocal\"\nV: Ins clef=treble name=\"Ins Melody\" snm=\"Inst.\"\nK:C\n% intro\nV: Vocal\n\"C\"z8|\"C\"z8|\"C\"z8|\"C\"z8|\nV: Ins\nC2E3CG,E-|E2E3CG,E-|E2E3CG,E-|E2E2G,A,C2|\nV: Vocal\n\"C\"z8|\"C\"z8|\"Am7\"z8|\"Am7\"z8|\nV: Ins\nC8-|C4D4|E8-|E4G4|\nV: Vocal\n\"F\"z8|\"F\"z8|\"C\"z8|\"C\"z6G2|\nV: Ins\nA,8-|A,4G,4|C8-|C6z2|\n% verse\nV: Vocal\n\"C\"G2GG2G2G-|\"C\"G2E2D2C2|\"Am\"DE2E3DE-|\"Am\"E2z4zC|\nV: Ins\nZ4|\nV: Vocal\n\"F\"DE2E3EE-|\"F\"ED3DC3|\"G\"D4E3D-|\"G\"D2z4zC|\nV: Ins\nZ4|\nV: Vocal\n\"C\"G2GG3G2|\"C\"G2G2\"G/B\"AB2c-|\"Am\"c3z4z|\"Am\"z4C2C2|\nV: Ins\nZ4|\nV: Vocal\n\"F\"D2EE2E2E-|\"F\"ED2z4C|\"G\"DE2E2D3|\"G\"D2z6|\nV: Ins\nZ4|\n% chorus\nV: Vocal\n\"C\"c8|\"C\"z2cc\"G/B\"d2e2|\"Am\"A4e4-|\"Am\"e4\"G6\"d4|\nV: Ins\nZ4|\nV: Vocal\n\"F\"c4cccc-|\"F\"c3zAG3|\"G\"AG2G2A2E-|\"G\"E2z6|\nV: Ins\nZ4|\nV: Vocal\n\"C\"c3c3cc-|\"C\"c2c2\"G/B\"d2e2|\"Am\"A4e4-|\"Am\"e4\"G6\"d4|\nV: Ins\nZ4|\nV: Vocal\n\"F\"c4cccc-|\"G\"c3zB4|\"C\"c2z6|\nV: Ins\nZ3|\n"
+      }
+    },
+    {
+      "id": 13,
+      "type": "Label (rgthree)",
+      "pos": [
+        0,
+        -280
+      ],
+      "size": [
+        1715.390625,
+        240
+      ],
+      "flags": {
+        "pinned": true,
+        "allow_interaction": false
+      },
+      "order": 6,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {
+        "fontSize": 24,
+        "fontFamily": "monospace",
+        "fontColor": "teal",
+        "textAlign": "left",
+        "backgroundColor": "",
+        "padding": 0,
+        "borderRadius": 0,
+        "angle": 0,
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.3",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "inputs": [],
+      "outputs": [],
+      "title": "\n\n>>==============================================================================================================================<<\n||██╗███╗   ██╗████████╗ ██████╗     ████████╗██╗  ██╗███████╗    ██╗      █████╗ ████████╗███████╗███╗   ██╗████████╗ ╔═══════╗||\n||██║████╗  ██║╚══██╔══╝██╔═══██╗    ╚══██╔══╝██║  ██║██╔════╝    ██║     ██╔══██╗╚══██╔══╝██╔════╝████╗  ██║╚══██╔══╝ ║╔═════╗║||\n||██║██╔██╗ ██║   ██║   ██║   ██║       ██║   ███████║█████╗      ██║     ███████║   ██║   █████╗  ██╔██╗ ██║   ██║    ║║ ███ ║║||\n||██║██║╚██╗██║   ██║   ██║   ██║       ██║   ██╔══██║██╔══╝      ██║     ██╔══██║   ██║   ██╔══╝  ██║╚██╗██║   ██║    ║║ ███ ║║||\n||██║██║ ╚████║   ██║   ╚██████╔╝       ██║   ██║  ██║███████╗    ███████╗██║  ██║   ██║   ███████╗██║ ╚████║   ██║    ║╚═════╝║||\n||╚═╝╚═╝  ╚═══╝   ╚═╝    ╚═════╝        ╚═╝   ╚═╝  ╚═╝╚══════╝    ╚══════╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═══╝   ╚═╝    ╚═══════╝||\n>>==============================================================================================================================<<\n",
+      "color": "#fff0",
+      "bgcolor": "#fff0"
+    },
+    {
+      "id": 14,
+      "type": "MarkdownNote",
+      "pos": [
+        22,
+        98
+      ],
+      "size": [
+        560,
+        732
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {},
+      "inputs": [],
+      "outputs": [],
+      "title": "How to use",
+      "widgets_values": [
+        "# ACE Music V1 Flash: edit the score\n\nNeeds **ComfyUI 0.49** or newer. Keep the melody of a song you made and change everything around it.\n\n1. **Score:** paste the score of a song here. You find it in the workflow *Text to Music*, in the node *The score*.\n2. **Lyrics:** the same words as before, or new ones with about as many syllables.\n3. **Caption:** describe the new style. Put the tempo and the key of the score into it, like `86 BPM, C major`.\n4. **Length:** the length of the old song.\n5. Press **Run**.\n\n## Reading the score\n- `K:C` is the key. `K:Cm` is C minor.\n- `Q:1/4=86` is the tempo.\n- Letters are notes, the numbers behind them are how long they last, `z` is a pause.\n- Names in quotes, like `\"Am\"`, are the chords.\n\nChange the key and the chords together. The singer follows the line *V: Vocal*.\n\n## Model\n- `ace_music_v1_flash_bf16.safetensors` in checkpoints (10.6 GB, full quality): [download](https://huggingface.co/supermind/ACE-Music-V1-Flash-BF16-comfyui)\n- Smaller: `ace_music_v1_flash_int8_convrot.safetensors` (6.9 GB): [download](https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash)\n\n**Node pack:** rgthree-comfy, only for the banner. Everything else is part of ComfyUI.\n\n**Licence:** ACE Music v1 Flash Community License. Commercial use is allowed. Above 500,000 US dollars of yearly revenue you need a licence from the makers. Made with [ACE Music](https://acemusic.ai).\n"
+      ],
+      "widgets_values_named": {
+        "text": "# ACE Music V1 Flash: edit the score\n\nNeeds **ComfyUI 0.49** or newer. Keep the melody of a song you made and change everything around it.\n\n1. **Score:** paste the score of a song here. You find it in the workflow *Text to Music*, in the node *The score*.\n2. **Lyrics:** the same words as before, or new ones with about as many syllables.\n3. **Caption:** describe the new style. Put the tempo and the key of the score into it, like `86 BPM, C major`.\n4. **Length:** the length of the old song.\n5. Press **Run**.\n\n## Reading the score\n- `K:C` is the key. `K:Cm` is C minor.\n- `Q:1/4=86` is the tempo.\n- Letters are notes, the numbers behind them are how long they last, `z` is a pause.\n- Names in quotes, like `\"Am\"`, are the chords.\n\nChange the key and the chords together. The singer follows the line *V: Vocal*.\n\n## Model\n- `ace_music_v1_flash_bf16.safetensors` in checkpoints (10.6 GB, full quality): [download](https://huggingface.co/supermind/ACE-Music-V1-Flash-BF16-comfyui)\n- Smaller: `ace_music_v1_flash_int8_convrot.safetensors` (6.9 GB): [download](https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash)\n\n**Node pack:** rgthree-comfy, only for the banner. Everything else is part of ComfyUI.\n\n**Licence:** ACE Music v1 Flash Community License. Commercial use is allowed. Above 500,000 US dollars of yearly revenue you need a licence from the makers. Made with [ACE Music](https://acemusic.ai).\n"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 15,
+      "type": "MarkdownNote",
+      "pos": [
+        22,
+        886
+      ],
+      "size": [
+        560,
+        270
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "showAdvanced": null,
+      "properties": {},
+      "inputs": [],
+      "outputs": [],
+      "title": "Contact",
+      "widgets_values": [
+        "# Workflow by Into The Latent\nFormerly AIKnowledge2Go\n\n*Content Creator*\n## Contact\n\n- **YouTube:** [Into The Latent](https://www.youtube.com/@IntoTheLatent)\n- **Patreon:** [AIKnowledgeCentral](https://patreon.com/AIKnowledgeCentral)\n- **Book an appointment:** [1hr 1-on-1 Stable Diffusion](https://koalendar.com/e/1hr-1-on-1-stable-diffusion)\n- **Email:** BeyondMatrixDevelopments@gmail.com\n- **Civitai:** [Into the Latent](https://civitai.com/user/Into_The_Latent)\n- **Link tree:** [All my Links](https://linktr.ee/intothelatent)\n"
+      ],
+      "widgets_values_named": {
+        "text": "# Workflow by Into The Latent\nFormerly AIKnowledge2Go\n\n*Content Creator*\n## Contact\n\n- **YouTube:** [Into The Latent](https://www.youtube.com/@IntoTheLatent)\n- **Patreon:** [AIKnowledgeCentral](https://patreon.com/AIKnowledgeCentral)\n- **Book an appointment:** [1hr 1-on-1 Stable Diffusion](https://koalendar.com/e/1hr-1-on-1-stable-diffusion)\n- **Email:** BeyondMatrixDevelopments@gmail.com\n- **Civitai:** [Into the Latent](https://civitai.com/user/Into_The_Latent)\n- **Link tree:** [All my Links](https://linktr.ee/intothelatent)\n"
+      },
+      "color": "#432",
+      "bgcolor": "#653"
+    }
+  ],
+  "links": [
+    [
+      1,
+      5,
+      1,
+      6,
+      0,
+      "CLIP"
+    ],
+    [
+      2,
+      1,
+      0,
+      6,
+      1,
+      "STRING"
+    ],
+    [
+      3,
+      2,
+      0,
+      6,
+      2,
+      "STRING"
+    ],
+    [
+      4,
+      3,
+      0,
+      6,
+      3,
+      "FLOAT"
+    ],
+    [
+      5,
+      4,
+      0,
+      6,
+      4,
+      "INT"
+    ],
+    [
+      6,
+      6,
+      1,
+      8,
+      0,
+      "FLOAT"
+    ],
+    [
+      7,
+      6,
+      0,
+      7,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      8,
+      5,
+      0,
+      9,
+      0,
+      "MODEL"
+    ],
+    [
+      9,
+      6,
+      0,
+      9,
+      6,
+      "CONDITIONING"
+    ],
+    [
+      10,
+      7,
+      0,
+      9,
+      7,
+      "CONDITIONING"
+    ],
+    [
+      11,
+      8,
+      0,
+      9,
+      8,
+      "LATENT"
+    ],
+    [
+      12,
+      4,
+      0,
+      9,
+      1,
+      "INT"
+    ],
+    [
+      13,
+      9,
+      0,
+      10,
+      0,
+      "LATENT"
+    ],
+    [
+      14,
+      5,
+      2,
+      10,
+      1,
+      "VAE"
+    ],
+    [
+      15,
+      10,
+      0,
+      11,
+      0,
+      "AUDIO"
+    ],
+    [
+      16,
+      12,
+      0,
+      6,
+      12,
+      "STRING"
+    ]
+  ],
+  "floatingLinks": null,
+  "groups": [
+    {
+      "id": 1,
+      "title": "How to use",
+      "bounding": [
+        0,
+        0,
+        604,
+        1178
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "1. Model",
+      "bounding": [
+        644,
+        0,
+        484,
+        1178
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "2. The score",
+      "bounding": [
+        1168,
+        0,
+        664,
+        1178
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "3. Your song",
+      "bounding": [
+        1872,
+        0,
+        564,
+        1178
+      ],
+      "color": "#8A8",
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "4. Write the music",
+      "bounding": [
+        2476,
+        0,
+        504,
+        1178
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 6,
+      "title": "5. Make the sound",
+      "bounding": [
+        3020,
+        0,
+        384,
+        1178
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    },
+    {
+      "id": 7,
+      "title": "6. Your song as a file",
+      "bounding": [
+        3444,
+        0,
+        504,
+        1178
+      ],
+      "color": "#3f789e",
+      "flags": {}
+    }
+  ],
+  "definitions": null,
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.9,
+      "offset": [
+        416,
+        110
+      ]
+    },
+    "reroutes": null
+  },
+  "version": 0.4
+}

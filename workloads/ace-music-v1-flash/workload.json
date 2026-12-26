@@ -1,0 +1,86 @@
+{
+  "id": "4d911bbc-4898-49da-960e-92cb2c545622",
+  "name": "ACE Music V1 Flash",
+  "description": "**ACE Music V1 Flash**: a whole song from a few lines of text, with singing, on your own graphics card.\n\n- Sings in 30 languages, or makes music without singing when you leave the lyrics empty\n- Writes a score first: open it, change it, and keep the melody while you swap the style\n- One minute of music in about 40 seconds on an RTX 5090, songs up to 10 minutes long\n- 8 GB profile: the smaller int8 file (6.9 GB). Pick it once in the node *Load Checkpoint*\n- 16 GB profile: the full bf16 file (10.6 GB)\n- Commercial use is allowed. Above 500,000 US dollars of yearly revenue you need a licence from the makers\n\nIncludes two workflows by **IntoTheLatent**: **Text to Music** and **Edit the Score**.",
+  "version": 1,
+  "subVersion": 0,
+  "isReleaseConfig": true,
+  "isLegacy": false,
+  "workloadTarget": "Installer",
+  "workflowType": "Audio",
+  "thumbnail": "thumbnail.webp",
+  "repository": {
+    "type": "ComfyUI",
+    "repositoryUrl": "https://github.com/comfyanonymous/ComfyUI",
+    "branch": "",
+    "commitHash": ""
+  },
+  "python": {
+    "pythonVersion": "3.12",
+    "interpreterPathOverride": "",
+    "pythonSource": "Auto",
+    "minimumPatchVersion": "",
+    "createVirtualEnvironment": true,
+    "createVramSettings": false,
+    "virtualEnvironmentName": "venv",
+    "installTriton": true,
+    "installSageAttention": true
+  },
+  "torch": {
+    "torchVersion": "2.11.0",
+    "cudaVersion": "13.0",
+    "indexUrl": ""
+  },
+  "paths": {
+    "rootDirectory": "",
+    "defaultModelDownloadDirectory": "",
+    "logFileName": "install.log",
+    "defaultDiffusionModelFolder": "",
+    "defaultLoraFolder": "",
+    "defaultVAEFolder": "",
+    "defaultCheckpointFolder": "",
+    "defaultEmbeddingFolder": "",
+    "defaultUpscalerFolder": "",
+    "defaultControlNetFolder": "",
+    "defaultTextEncoderFolder": "",
+    "defaultClipFolder": "",
+    "defaultClipVisionFolder": "",
+    "coreModelsDirectory": ""
+  },
+  "vram": {
+    "vramProfiles": "8,16"
+  },
+  "installLamaCpp": false,
+  "selectedLamaCppWheelId": null,
+  "gitRepositories": [
+    "22c44679-20c2-4320-bfe7-dc1c9cd66f31",
+    "bb68fb22-52c1-428f-93a3-106e44d8fcf8"
+  ],
+  "modelDownloads": [
+    {
+      "id": "dc42faff-0715-4910-a247-e89f70cf104d",
+      "name": "ace_music_v1_flash",
+      "downloadLinks": [
+        {
+          "id": "132b7917-28ba-443a-a90a-7060767a5e3f",
+          "url": "https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash/resolve/main/checkpoints/ace_music_v1_flash_int8_convrot.safetensors",
+          "vramProfile": "VRAM_8GB",
+          "destination": "",
+          "enabled": true
+        },
+        {
+          "id": "151adb17-d87e-4281-a9ea-9b0fb550b1c7",
+          "url": "https://huggingface.co/supermind/ACE-Music-V1-Flash-BF16-comfyui/resolve/main/ace_music_v1_flash_bf16.safetensors",
+          "vramProfile": "VRAM_16GB",
+          "destination": "",
+          "enabled": true
+        }
+      ],
+      "url": "",
+      "destination": "models/checkpoints",
+      "vramProfile": "VRAM_8GB",
+      "enabled": true,
+      "isPlaceholder": false
+    }
+  ]
+}
