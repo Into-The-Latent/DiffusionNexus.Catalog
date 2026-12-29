@@ -12,7 +12,7 @@
     "subVersion": { "type": "integer", "minimum": 0 },
     "isReleaseConfig": { "type": "boolean" },
     "isLegacy": { "type": "boolean" },
-    "workloadTarget": { "enum": ["Installer", "DiffusionNexusCore"] },
+    "workloadTarget": { "enum": ["Installer", "DiffusionNexusCore", "Studio"] },
     "workflowType": { "enum": ["Image", "Video", "Audio"] },
     "thumbnail": { "type": ["string", "null"] },
     "repository": {

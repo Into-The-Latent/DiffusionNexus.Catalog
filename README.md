@@ -52,11 +52,15 @@ gets all of it, whichever app the workloads are for.
 - **Each app picks its own channel** (Settings → Catalog in both). Two apps on the same channel share the
   folder, so they always see the same catalog version. One app on Stable and the other on Preview keep two
   folders side by side.
-- **Each app announces only changes to its own workloads**, decided by `workloadTarget` (`Installer` or
-  `DiffusionNexusCore`) in the manifest. A workflow counts for the apps of the workloads it lists. So a
+- **Each app announces only changes to its own workloads**, decided by `workloadTarget` in the manifest:
+  `Installer`, `DiffusionNexusCore` (the old app, "Diffusion Nexus Core (legacy)" in the Catalog Editor) or
+  `Studio` (DiffusionNexus Studio). A workflow counts for the apps of the workloads it lists. So a
   release that changes only DiffusionNexus workloads is applied by the installer too, but installer users
   see no "update available" notice. Manifests packed before `dn-catalog` 2.3.0 have no target, and every
-  change in them counts for both apps.
+  change in them counts for every app.
+- **`Studio` needs SDK 2.9.0.** An app or Catalog Editor built with an older SDK skips a `Studio` workload and
+  loads the rest, but announces a new one as if it were its own. So release a Stable catalog with a `Studio`
+  workload only after an installer with SDK 2.9.0 or later is out.
 - **Applying automatically** is a per-app setting, off by default. With it off the app shows the notice
   and the list of changes and the user applies.
 - **Format changes.** A release whose `schemaVersion` is `N` lands in `format-N`. An app that can't read
